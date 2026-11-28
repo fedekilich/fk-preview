@@ -10,3 +10,10 @@ Contexto/
 # Python
 __pycache__/
 *.pyc
+
+# Panel de admin: es de uso local, no se publica (ni se versiona)
+admin.html
+assets/js/admin.js
+assets/js/admin-toml.js
+assets/css/admin.css
+MANUAL-PANEL.md
