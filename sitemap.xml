@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Si se suma o se saca un caso, actualizar esta lista -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fedekilich.com/</loc></url>
+  <url><loc>https://fedekilich.com/all-work.html</loc></url>
+  <url><loc>https://fedekilich.com/about.html</loc></url>
+  <url><loc>https://fedekilich.com/contact.html</loc></url>
+  <url><loc>https://fedekilich.com/lab.html</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=gcba</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=mammina-fit</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=driving-team</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=ama-studio</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=carol-wilson</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=arm</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=ox-beard-care</loc></url>
+  <url><loc>https://fedekilich.com/work.html?case=inviu</loc></url>
+</urlset>

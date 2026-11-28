@@ -212,6 +212,13 @@ es = "No hay casos con ese tag."
 en = "No cases with that tag."
 
 
+# ─── Página 404 ──────────────────────────────────────────────────────────
+
+[ui.error404.title]
+nota = "Mensaje de la página que aparece cuando la dirección no existe."
+es = "Esta página no existe."
+en = "This page doesn't exist."
+
 # ─── Lab ─────────────────────────────────────────────────────────────────
 
 [ui.lab.eyebrow]
@@ -1049,6 +1056,14 @@ en = ""
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Caso del portfolio de Fede Kilich."
 en = ""
+
+
+# ─── 404.html ────────────────────────────────────────────────────────────
+
+[pagina.404.title]
+nota = "Título de la pestaña en la página 404."
+es = "Página no encontrada - Fede Kilich"
+en = "Page not found - Fede Kilich"
 
 
 # ══════════════════════════════════════════════════════════════════════════

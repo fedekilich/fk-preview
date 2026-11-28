@@ -120,3 +120,15 @@ export const featured = (cases) => cases.filter((kase) => kase.featured);
 export function queryParam(name) {
   return new URLSearchParams(location.search).get(name);
 }
+
+// Dirección oficial de una página que depende de la query (caso o experimento).
+// Siempre apunta al dominio, aunque se esté viendo en local o en el preview.
+export function setCanonical(path) {
+  let link = document.querySelector('link[rel="canonical"]');
+  if (!link) {
+    link = document.createElement("link");
+    link.rel = "canonical";
+    document.head.append(link);
+  }
+  link.href = `https://fedekilich.com/${path}`;
+}

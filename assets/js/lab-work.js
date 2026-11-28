@@ -1,7 +1,7 @@
 // Detalle de experimento — se resuelve con ?item=<id>; sin parámetro cae al primero.
 
 import { t, pick } from "../../data/i18n.js";
-import { initSite, getLang, onLangChange, loadLabItems, queryParam } from "./site.js";
+import { initSite, getLang, onLangChange, loadLabItems, queryParam, setCanonical } from "./site.js";
 import { mediaPlaceholder, mediaItem } from "./ui.js";
 
 const notFoundEl = document.getElementById("not-found");
@@ -46,6 +46,8 @@ function render() {
   const title = pick(item.title, lang);
 
   document.title = `${title || t("lab.title", lang)} - Fede Kilich`;
+
+  setCanonical(`lab-work.html?item=${encodeURIComponent(item.id)}`);
 
   nodes.client.textContent = pick(item.client, lang);
   nodes.title.textContent = title;

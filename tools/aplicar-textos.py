@@ -7,6 +7,7 @@
 
 Escribe data/strings.js entero y mezcla el texto dentro de cases.json, lab.json
 y timeline.json sin tocar el resto de esos archivos (orden, destacados, media).
+En el <head> de cada página escribe el título y la descripción de `pagina.*`.
 Si el archivo de contenido tiene algo mal, no escribe nada.
 """
 import json, os, re, sys, tomllib
@@ -58,6 +59,35 @@ def revisar(entradas):
 
 def bilingue(e):
     return {"es": (e.get("es") or "").strip(), "en": (e.get("en") or "").strip()}
+
+
+def escapar(texto):
+    for crudo, entidad in (("&", "&amp;"), ("<", "&lt;"), (">", "&gt;"), ('"', "&quot;")):
+        texto = texto.replace(crudo, entidad)
+    return texto
+
+
+# Dónde aparece cada texto de `pagina.<slug>.*` dentro del <head>. Va escrito en
+# el HTML porque los buscadores y las vistas previas de links no corren el JS.
+EN_EL_HEAD = (
+    ("title", r"(<title[^>]*>)([^<]*)(</title>)"),
+    ("title", r'(<meta property="og:title" content=")([^"]*)(")'),
+    ("description", r'(<meta name="description"[^>]*? content=")([^"]*)(")'),
+    ("description", r'(<meta property="og:description" content=")([^"]*)(")'),
+)
+
+
+def volcar_head(html, slug, entradas, archivo, cambios):
+    for campo, patron in EN_EL_HEAD:
+        nuevo = (entradas.get(f"pagina.{slug}.{campo}", {}).get("es") or "").strip()
+        m = re.search(patron, html)
+        if not nuevo or not m:
+            continue
+        nuevo = escapar(nuevo)
+        if m.group(2) != nuevo:
+            cambios.append((archivo, f"head · {campo}", m.group(2), nuevo))
+            html = html[:m.start(2)] + nuevo + html[m.end(2):]
+    return html
 
 
 def faltantes(entradas):
@@ -193,6 +223,12 @@ def main():
             cambios.append(("*.html", f"{viejo} → {nuevo}", f"{n} apariciones", nuevo))
             reemplazos.append((viejo, nuevo))
 
+    # ─── Head de cada página ───
+    paginas = {}
+    for archivo in html_files:
+        html = open(r(archivo), encoding="utf-8").read()
+        paginas[archivo] = volcar_head(html, archivo[:-5], entradas, archivo, cambios)
+
     # ─── Reporte ───
     if not cambios:
         print("El archivo de contenido y el sitio ya dicen lo mismo.")
@@ -215,12 +251,10 @@ def main():
         with open(ruta, "w", encoding="utf-8") as f:
             json.dump(datos, f, ensure_ascii=False, indent=2)
             f.write("\n")
-    for archivo in html_files:
-        ruta = r(archivo)
-        html = open(ruta, encoding="utf-8").read()
+    for archivo, html in paginas.items():
         for viejo, nuevo in reemplazos:
             html = html.replace(viejo, nuevo)
-        open(ruta, "w", encoding="utf-8").write(html)
+        open(r(archivo), "w", encoding="utf-8").write(html)
 
     print("\nAplicado.")
 

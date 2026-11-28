@@ -1,7 +1,7 @@
 // Detalle de caso — se resuelve con ?case=<id>; sin parámetro cae al primero.
 
 import { t, pick } from "../../data/i18n.js";
-import { initSite, getLang, onLangChange, loadCases, loadTags, tagLabel, queryParam } from "./site.js";
+import { initSite, getLang, onLangChange, loadCases, loadTags, tagLabel, queryParam, setCanonical } from "./site.js";
 import { el, mediaPlaceholder, mediaItem, mediaCover } from "./ui.js";
 
 const notFoundEl = document.getElementById("not-found");
@@ -1202,6 +1202,7 @@ function render() {
   const title = pick(kase.title, lang);
 
   document.title = `${title} - Fede Kilich`;
+  setCanonical(`work.html?case=${encodeURIComponent(kase.id)}`);
 
   const client = pick(kase.client, lang);
   nodes.client.textContent = client;
