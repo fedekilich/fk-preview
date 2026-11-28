@@ -80,7 +80,8 @@ en = "Brand, Motion & AI"
 nota = "Bajada del hero de Home, un solo párrafo. Es la primera definición de qué hacés: lo lee un reclutador antes que nada."
 es = """
 Me enfoco en identidad visual, motion design y procesos creativos potenciados por IA. Trabajo en soluciones visuales que ordenan y fortalecen la comunicación de marca. Mi recorrido de más de 15 años por distintas disciplinas del diseño hoy me permite resolver proyectos completos y coordinar equipos multidisciplinarios."""
-en = ""
+en = """
+I focus on visual identity, motion design and AI-powered creative processes. I work on visual solutions that organize and strengthen brand communication. More than 15 years across different design disciplines now allow me to deliver complete projects and lead multidisciplinary teams."""
 
 [ui.hero.scroll]
 nota = "Label del indicador de scroll al pie del hero."
@@ -235,7 +236,8 @@ en = "Lab"
 nota = "Bajada de Lab: por qué existe la sección y en qué se diferencia del trabajo con clientes."
 es = """
 Ganas de crear, probar, experimentar. De ahí salen los proyectos propios en los que exploro herramientas y técnicas que después llevo al trabajo."""
-en = ""
+en = """
+The urge to create, try things out and experiment. That's where my personal projects come from: I use them to explore tools and techniques that I later bring into my work."""
 
 [ui.lab.soon]
 nota = "La palabra grande sobre el vidrio esmerilado, mientras Lab todavía no tenga experimentos cargados. Al lado lleva un cursor verde titilando que pone el CSS, no va en el texto."
@@ -273,7 +275,7 @@ en = "About"
 [ui.about.title]
 nota = "Titular de About (h1). Se corta a ~16 caracteres por línea. El espacio entre «las» y «marcas.» es duro (no se parte): evita que «marcas.» quede sola en la última línea."
 es = "Más de 15 años haciendo lucir la identidad de las marcas."
-en = ""
+en = "More than 15 years helping brands look their best."
 
 [ui.about.name]
 nota = "Tu nombre, abajo del titular de About, alineado a la izquierda."
@@ -283,7 +285,7 @@ en = "Fede Kilich"
 [ui.about.role]
 nota = "Tu rol, abajo del titular de About, alineado a la derecha. Enfrenta al nombre. Es el único lugar visible del sitio donde dice Design Lead."
 es = "Design Lead · Brand, Motion & IA"
-en = ""
+en = "Design Lead · Brand, Motion & AI"
 
 [ui.about.photoAlt]
 nota = "Descripción de tu foto de About para quien no la ve (lectores de pantalla, imagen rota). No se muestra en pantalla."
@@ -294,25 +296,29 @@ en = "Fede Kilich seated, looking at the camera."
 nota = "Primer párrafo de About: el recorrido como punto de partida."
 es = """
 Mi trayectoria en el diseño y la comunicación visual me llevó por distintos entornos, industrias y disciplinas, y cada etapa fue ampliando mi forma de entender el diseño y lo que puede hacer por una marca."""
-en = ""
+en = """
+My path through design and visual communication has taken me across different environments, industries and disciplines, and each stage broadened the way I understand design and what it can do for a brand."""
 
 [ui.about.p2]
 nota = "Segundo párrafo de About: qué le dejó cada entorno (productoras, agencias, gobierno, financiero)."
 es = """
 Las productoras me dieron profundidad técnica y el lenguaje audiovisual; las agencias, ritmo y capacidad de resolver bajo presión; la comunicación de gobierno, escala y gestión de equipos y proyectos, incluso en contextos críticos como la pandemia; y el sector financiero, claridad y consistencia para comunicar temas complejos."""
-en = ""
+en = """
+Production companies gave me technical depth and the language of audiovisual work; agencies, pace and the ability to solve problems under pressure; government communication, scale and experience managing teams and projects, even in critical contexts such as the pandemic; and the financial sector, clarity and consistency in communicating complex topics."""
 
 [ui.about.p3]
 nota = "Tercer párrafo de About: versatilidad, visión integral y el lugar de la IA. Es el argumento central del posicionamiento."
 es = """
 Hoy, todo eso se traduce en versatilidad y en una visión integral de la comunicación visual, lo que me permite entender qué necesita cada proyecto, definir el criterio y coordinar el trabajo de equipos internos y externos, sin dejar de participar directamente en el diseño. En ese mismo camino incorporé la inteligencia artificial, que uso para automatizar procesos y ampliar la producción a partir de universos de marca bien definidos, sin perder el control creativo."""
-en = ""
+en = """
+Today all of that adds up to versatility and a comprehensive view of visual communication, which lets me understand what each project needs, set the creative direction and coordinate in-house and external teams, while staying hands-on in the design itself. Along the way I brought in artificial intelligence, which I use to automate processes and scale production from well-defined brand universes, without losing creative control."""
 
 [ui.about.p4]
 nota = "Cuarto párrafo de About: qué aporta en cada caso. Cierra con el objetivo."
 es = """
 Esa mezcla de oficio, gestión y criterio es lo que aporto en cada caso, ya sea liderando un equipo o en un trabajo puntual. Mi objetivo es ordenar y fortalecer la comunicación visual de cada marca, y lograr que refleje su esencia, lo que realmente es."""
-en = ""
+en = """
+That mix of craft, management and judgment is what I bring to every job, whether I'm leading a team or working on a one-off piece. My goal is to organize and strengthen each brand's visual communication, and to make it reflect its essence: what it truly is."""
 
 [ui.about.timelineTitle]
 nota = "Título de la sección de recorrido profesional en About."
@@ -370,12 +376,12 @@ en = "· Copied"
 [ui.contact.copyFail]
 nota = "Aviso si el navegador bloqueó el copiado, para que lo seleccione a mano."
 es = "· No se pudo copiar"
-en = ""
+en = "· Couldn't copy"
 
 [ui.contact.based]
 nota = "Línea de cierre de Contact: desde dónde trabajás y con qué alcance."
 es = "Desde Buenos Aires, para cualquier lugar del mundo."
-en = ""
+en = "Based in Buenos Aires, working anywhere in the world."
 
 
 # ─── Placeholders de imagen y video ──────────────────────────────────────
@@ -972,12 +978,12 @@ en = ""
 [pagina.about.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "About - Fede Kilich"
-en = ""
+en = "About - Fede Kilich"
 
 [pagina.about.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Design Lead · Brand, Motion & IA. Más de 15 años haciendo lucir la identidad de las marcas."
-en = ""
+en = "Design Lead · Brand, Motion & AI. More than 15 years helping brands look their best."
 
 
 # ─── all-work.html ───────────────────────────────────────────────────────
@@ -985,12 +991,12 @@ en = ""
 [pagina.all-work.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Todo el trabajo - Fede Kilich"
-en = ""
+en = "All Work - Fede Kilich"
 
 [pagina.all-work.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Catálogo completo de casos: branding, motion y comunicación institucional."
-en = ""
+en = "The full case catalog: branding, motion and institutional communication."
 
 
 # ─── contact.html ────────────────────────────────────────────────────────
@@ -998,12 +1004,12 @@ en = ""
 [pagina.contact.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Contact - Fede Kilich"
-en = ""
+en = "Contact - Fede Kilich"
 
 [pagina.contact.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Contacto de Fede Kilich, Design Lead en Buenos Aires."
-en = ""
+en = "Contact Fede Kilich, Design Lead in Buenos Aires."
 
 
 # ─── index.html ──────────────────────────────────────────────────────────
@@ -1011,12 +1017,12 @@ en = ""
 [pagina.index.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Fede Kilich - Design Lead · Brand, Motion & IA"
-en = ""
+en = "Fede Kilich - Design Lead · Brand, Motion & AI"
 
 [pagina.index.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Design Lead en Buenos Aires. Identidad visual, motion design y procesos creativos potenciados por IA."
-en = ""
+en = "Design Lead in Buenos Aires. Visual identity, motion design and AI-powered creative processes."
 
 
 # ─── lab-work.html ───────────────────────────────────────────────────────
@@ -1024,12 +1030,12 @@ en = ""
 [pagina.lab-work.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Lab - Fede Kilich"
-en = ""
+en = "Lab - Fede Kilich"
 
 [pagina.lab-work.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Experimento del Lab de Fede Kilich."
-en = ""
+en = "An experiment from Fede Kilich's Lab."
 
 
 # ─── lab.html ────────────────────────────────────────────────────────────
@@ -1037,12 +1043,12 @@ en = ""
 [pagina.lab.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Lab - Fede Kilich"
-en = ""
+en = "Lab - Fede Kilich"
 
 [pagina.lab.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Proyectos propios de Fede Kilich para explorar herramientas y técnicas de diseño."
-en = ""
+en = "Personal projects by Fede Kilich to explore design tools and techniques."
 
 
 # ─── work.html ───────────────────────────────────────────────────────────
@@ -1050,12 +1056,12 @@ en = ""
 [pagina.work.title]
 nota = "Título de la pestaña del navegador y de los resultados de búsqueda."
 es = "Caso - Fede Kilich"
-en = ""
+en = "Case - Fede Kilich"
 
 [pagina.work.description]
 nota = "Resumen de la página para buscadores y para las tarjetas al compartir el link."
 es = "Caso del portfolio de Fede Kilich."
-en = ""
+en = "A case from Fede Kilich's portfolio."
 
 
 # ─── 404.html ────────────────────────────────────────────────────────────
