@@ -365,11 +365,6 @@ nota = "Aviso si el navegador bloqueó el copiado, para que lo seleccione a mano
 es = "· No se pudo copiar"
 en = ""
 
-[ui.contact.copyHint]
-nota = "Texto del botón de email para lectores de pantalla: aclara que copia, no que abre el correo."
-es = "Click para copiar el email"
-en = "Click to copy the email"
-
 [ui.contact.based]
 nota = "Línea de cierre de Contact: desde dónde trabajás y con qué alcance."
 es = "Desde Buenos Aires, para cualquier lugar del mundo."
@@ -737,37 +732,7 @@ en = "Generative AI"
 # ══════════════════════════════════════════════════════════════════════════
 
 
-# ─── 1. experimento-02   ·   id: experimento-02 ──────────────────────────
-
-[lab.experimento-02.client]
-nota = "Cliente o marco del experimento. Se muestra dentro del recuadro del video y como volanta del detalle."
-es = "Proyecto personal"
-en = ""
-
-[lab.experimento-02.title]
-nota = "Título del experimento, en la card y en el detalle."
-es = ""
-en = ""
-
-[lab.experimento-02.role]
-nota = "Qué hiciste. Va en la ficha del detalle."
-es = ""
-en = ""
-
-[lab.experimento-02.period]
-nota = "Cuándo se hizo. Va en la ficha del detalle."
-es = "2025"
-en = ""
-
-[lab.experimento-02.text]
-nota = "Una línea sobre qué es la pieza. Se lee en la card y bajo el título del detalle."
-es = ""
-en = ""
-
-[lab.experimento-02.narrative]
-nota = "El experimento contado completo. Es el cuerpo del detalle."
-es = ""
-en = ""
+# Sin experimentos cargados: el Lab muestra «Próximamente».
 
 
 # ══════════════════════════════════════════════════════════════════════════

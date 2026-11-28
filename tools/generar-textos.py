@@ -111,13 +111,10 @@ def main():
 
     # ─── Timeline ───
     hitos = json.load(open(r("data/timeline.json"), encoding="utf-8"))["milestones"]
-    partes.append(banner("Recorrido", "Los hitos del timeline de About. Los dos últimos tienen caseId: su\nteaser y su detalle se toman del caso, así que acá quedan vacíos."))
+    partes.append(banner("Recorrido", "Los hitos del timeline de About."))
     for h in sorted(hitos, key=lambda x: x.get("order", 0)):
-        marca = f'   ·   toma el texto del caso «{h["caseId"]}»' if h.get("caseId") else ""
-        partes.append(seccion(f'{h["order"]}. {bi(h["title"])[0]}   ·   id: {h["id"]}{marca}'))
+        partes.append(seccion(f'{h["order"]}. {bi(h["title"])[0]}   ·   id: {h["id"]}'))
         for campo, nota in N.HITO.items():
-            if h.get("caseId") and campo in ("teaser", "expanded"):
-                continue
             es, en = bi(h.get(campo))
             partes.append(entrada(f'hito.{h["id"]}.{campo}', nota, limpio(es), limpio(en)))
 

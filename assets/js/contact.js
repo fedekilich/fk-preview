@@ -49,4 +49,4 @@ async function handleCopy() {
 
 initSite();
 
-if (button) button.addEventListener("click", handleCopy);
+if (button && status && value) button.addEventListener("click", handleCopy);

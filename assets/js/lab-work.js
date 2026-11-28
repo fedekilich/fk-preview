@@ -21,12 +21,14 @@ const nodes = {
 };
 
 let items = [];
+let loaded = false;
 
 function render() {
   const lang = getLang();
-  if (!items.length) return;
+  // Antes de que lleguen los datos no hay nada que decidir
+  if (!loaded) return;
 
-  const wanted = queryParam("item") || items[0].id;
+  const wanted = queryParam("item") || items[0]?.id;
   const index = items.findIndex((item) => item.id === wanted);
 
   if (index === -1) {
@@ -75,6 +77,7 @@ onLangChange(render);
 
 loadLabItems().then((all) => {
   items = all;
+  loaded = true;
   render();
 });
 

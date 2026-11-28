@@ -1,6 +1,5 @@
 // About — narrativa + timeline "Recorrido".
-// Los hitos salen de data/timeline.json; los que declaran caseId toman su texto
-// de data/cases.json (campos oneLiner y narrative).
+// Los hitos salen de data/timeline.json.
 //
 // La descripción larga ya no se abre con un botón: el scroll decide qué hito
 // está activo, la anterior se desvanece y la nueva aparece. Dos decisiones
@@ -12,7 +11,7 @@
 //      del navegador y para un lector de pantalla.
 
 import { pick } from "../../data/i18n.js";
-import { initSite, getLang, onLangChange, loadCases, loadMilestones } from "./site.js";
+import { initSite, getLang, onLangChange, loadMilestones } from "./site.js";
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -23,8 +22,6 @@ const yearNumEl = yearEl ? yearEl.querySelector(".timeline__year-num") : null;
 
 /** Nodos de cada hito, para repintar sin reconstruir el DOM. */
 const rows = [];
-/** Casos cargados desde data/cases.json, indexados por id. */
-let casesById = new Map();
 /** Hito activo según el scroll (-1 = todavía ninguno). */
 let activeIndex = -1;
 
@@ -111,7 +108,7 @@ function buildRow(hito, index) {
 }
 
 /* ---------------------------------------------------------------
-   Texto (se repinta al cambiar de idioma o al llegar los casos)
+   Texto (se repinta al cambiar de idioma)
    --------------------------------------------------------------- */
 
 function paint() {
@@ -119,16 +116,8 @@ function paint() {
 
   rows.forEach((node) => {
     const { hito } = node;
-    let teaserText = hito.teaser ? pick(hito.teaser, lang) : "";
-    let detailText = hito.expanded ? pick(hito.expanded, lang) : "";
-
-    if (hito.caseId) {
-      const kase = casesById.get(hito.caseId);
-      if (kase) {
-        teaserText = pick(kase.oneLiner, lang);
-        detailText = pick(kase.narrative, lang);
-      }
-    }
+    const teaserText = hito.teaser ? pick(hito.teaser, lang) : "";
+    const detailText = hito.expanded ? pick(hito.expanded, lang) : "";
 
     const roleText = hito.role ? pick(hito.role, lang) : "";
 
@@ -140,9 +129,6 @@ function paint() {
     node.teaser.hidden = !teaserText;
     node.detail.textContent = detailText;
     node.openEnded = openEndedWord(hito, lang);
-
-    // Un hito sin narrativa cargada no reserva espacio ni cruza nada
-    node.row.classList.toggle("tl-row--sin-detalle", !detailText);
   });
 
   updateProgress();
@@ -322,11 +308,6 @@ function init() {
   onLangChange(paint);
 
   loadMilestones().then(buildTimeline);
-
-  loadCases().then((cases) => {
-    casesById = new Map(cases.map((kase) => [kase.id, kase]));
-    paint();
-  });
 }
 
 init();

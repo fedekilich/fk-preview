@@ -28,6 +28,7 @@ const nodes = {
 };
 
 let cases = [];
+let loaded = false;
 
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = lightbox.querySelector(".lb__img");
@@ -164,8 +165,6 @@ function imageItem(item, lang) {
   if (!item.zoom) {
     img.className = item.transparent ? "piece piece--clear rv" : "piece rv";
     if (item.shadow) img.classList.add("is-sh");
-    // Montaje provisorio: sin etiqueta en la página, marcado para encontrarlo
-    if (item.montage) img.classList.add("is-mk");
     return img;
   }
 
@@ -304,8 +303,6 @@ function plainImage(entry, lang, className = "") {
   if (className) img.className = className;
   if (entry.shadow) img.classList.add("is-sh");
   if (entry.rounded) img.classList.add("is-rounded");
-  // Montaje provisorio: sin etiqueta en la página, marcado para encontrarlo
-  if (entry.montage) img.classList.add("is-mk");
   // Un dibujo más chico que el resto se agranda solo (íconos)
   if (entry.scale) img.style.scale = entry.scale;
   if (entry.background) img.style.background = entry.background;
@@ -1184,9 +1181,10 @@ lightbox.addEventListener("close", () => {
 
 function render() {
   const lang = getLang();
-  if (!cases.length) return;
+  // Antes de que lleguen los datos no hay nada que decidir
+  if (!loaded) return;
 
-  const wanted = queryParam("case") || cases[0].id;
+  const wanted = queryParam("case") || cases[0]?.id;
   const index = cases.findIndex((kase) => kase.id === wanted);
 
   if (index === -1) {
@@ -1262,6 +1260,7 @@ onLangChange(render);
 
 Promise.all([loadCases(), loadTags()]).then(([all]) => {
   cases = all;
+  loaded = true;
   render();
 });
 
