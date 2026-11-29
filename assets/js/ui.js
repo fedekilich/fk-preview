@@ -1,6 +1,7 @@
 // Piezas de DOM que comparten varias páginas.
 
 import { t, pick } from "../../data/i18n.js";
+import { VARIANTES, ANCHO_COPIA } from "../../data/variantes.js";
 import { tagLabel } from "./site.js";
 
 export function el(tag, className, text) {
@@ -33,6 +34,25 @@ export function mediaPlaceholder({ className = "", name = "", label, icon = "" }
 }
 
 /**
+ * Pone la fuente de una imagen. Si tiene copia liviana
+ * (tools/generar-imagenes.py) se ofrecen las dos y el navegador elige según el
+ * ancho y la densidad de la pantalla. `data-full` guarda la original para
+ * ampliarla.
+ */
+export function setSource(img, src) {
+  const width = VARIANTES[src];
+  if (width) {
+    const light = src.replace(/\.\w+$/, `-${ANCHO_COPIA}.webp`);
+    // En el teléfono las piezas van con margen: sin ese 90 % los más grandes
+    // (430 px a triple densidad) pedirían la original
+    img.sizes = "(max-width: 760px) 90vw, 100vw";
+    img.srcset = `${light} ${ANCHO_COPIA}w, ${src} ${width}w`;
+    img.dataset.full = src;
+  }
+  img.src = src;
+}
+
+/**
  * Portada real de un caso. Usa el mismo marco que el placeholder (misma clase
  * `media-ph`), así hereda las proporciones y el hover que ya define el CSS de
  * cada contexto: 4/3 en las cards, 21/9 arriba del detalle.
@@ -41,7 +61,7 @@ export function mediaCover({ src, alt = "", className = "", focus = "" }) {
   const box = el("div", `media-ph media-ph--foto ${className}`.trim());
   const img = document.createElement("img");
   img.className = "media-ph__img";
-  img.src = src;
+  setSource(img, src);
   img.alt = alt;
   // La portada se recorta al cuadro de la card: `coverFocus` elige qué parte
   // se conserva cuando la proporción no coincide (por defecto, el centro).
@@ -67,7 +87,7 @@ export function mediaItem(entry, lang) {
 
   const figure = el("figure", "detail__media");
   const img = document.createElement("img");
-  img.src = entry.src;
+  setSource(img, entry.src);
   img.alt = pick(entry.alt, lang);
   img.loading = "lazy";
   figure.append(img);

@@ -2,7 +2,7 @@
 
 import { t, pick } from "../../data/i18n.js";
 import { initSite, getLang, onLangChange, loadCases, loadTags, tagLabel, queryParam, setCanonical } from "./site.js";
-import { el, mediaPlaceholder, mediaItem, mediaCover } from "./ui.js";
+import { el, mediaPlaceholder, mediaItem, mediaCover, setSource } from "./ui.js";
 
 const notFoundEl = document.getElementById("not-found");
 const articleEl = document.getElementById("case");
@@ -157,7 +157,7 @@ function textBlock(block, lang) {
 
 function imageItem(item, lang) {
   const img = document.createElement("img");
-  img.src = item.src;
+  setSource(img, item.src);
   img.alt = pick(item.alt, lang);
   img.loading = "lazy";
   img.decoding = "async";
@@ -191,7 +191,7 @@ function videoItem(item, lang) {
 
   if (item.poster) {
     const img = document.createElement("img");
-    img.src = item.poster;
+    setSource(img, item.poster);
     img.alt = "";
     img.loading = "lazy";
     img.decoding = "async";
@@ -297,7 +297,7 @@ function reveal(node, step) {
 // Imagen suelta: se apoya directo sobre la franja, sin marco ni fondo.
 function plainImage(entry, lang, className = "") {
   const img = document.createElement("img");
-  img.src = entry.src;
+  setSource(img, entry.src);
   img.alt = pick(entry.alt, lang);
   img.loading = "lazy";
   img.decoding = "async";
@@ -1166,7 +1166,8 @@ function setFormat(sectioned) {
 
 function openZoom(button, img) {
   zoomOrigin = button;
-  lightboxImg.src = img.currentSrc || img.src;
+  // Al ampliar va siempre la original, no la copia liviana
+  lightboxImg.src = img.dataset.full || img.currentSrc || img.src;
   lightboxImg.alt = img.alt;
   document.documentElement.style.overflow = "hidden";
   lightbox.showModal();
