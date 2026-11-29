@@ -92,7 +92,11 @@ def main():
 
     if "--commit" in sys.argv:
         version = git(RAIZ, "log", "-1", "--format=%h %s").decode().strip()
-        git(destino, "commit", "-q", "-m", f"Publica el portfolio: {version}")
+        # Firma con el mismo autor que este repo: el clon no trae uno propio
+        autor = []
+        for clave in ("user.name", "user.email"):
+            autor += ["-c", f"{clave}={git(RAIZ, 'config', clave).decode().strip()}"]
+        git(destino, *autor, "commit", "-q", "-m", f"Publica el portfolio: {version}")
         print("\nCommiteado en producción. Para publicar: git -C .produccion push")
     else:
         # Simulacro: producción queda como estaba
