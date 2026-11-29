@@ -640,7 +640,7 @@ valor = ""
 [caso.inviu.client]
 nota = "Cliente y contexto del caso. Se muestra en la card (home y Todo el trabajo); en la página del caso, la volanta usa `eyebrow`."
 es = "Inviu · Grupo Financiero Galicia"
-en = ""
+en = "Inviu · Grupo Financiero Galicia"
 
 [caso.inviu.title]
 nota = "Título del caso. Aparece en la card, en el detalle y en la pestaña del navegador."
@@ -650,7 +650,7 @@ en = "Inviu"
 [caso.inviu.oneLiner]
 nota = "Una línea que resume el caso. Es lo que se lee en la card del catálogo y bajo el título del detalle."
 es = "Comunicación visual de una compañía regional de servicios para asesores financieros"
-en = ""
+en = "Visual communication for a regional company providing services to financial advisors"
 
 [caso.inviu.role]
 nota = "Qué hiciste vos en el proyecto. Va en la ficha del detalle."
