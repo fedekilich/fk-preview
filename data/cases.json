@@ -2517,7 +2517,7 @@
       "order": 4,
       "client": {
         "es": "AMA Studio",
-        "en": ""
+        "en": "AMA Studio"
       },
       "url": "https://alexandermartinez.com",
       "title": {
@@ -2526,11 +2526,11 @@
       },
       "eyebrow": {
         "es": "Caso · Bretzel Brand Lab",
-        "en": ""
+        "en": "Case study · Bretzel Brand Lab"
       },
       "oneLiner": {
         "es": "Identidad, web y redes de un estudio de entrenamiento funcional en Zúrich",
-        "en": ""
+        "en": "Identity, website and social media for a functional training studio in Zurich"
       },
       "role": {
         "es": "Brand Designer",
@@ -2586,7 +2586,7 @@
           "wide": true,
           "value": {
             "es": "Identidad visual, brand guidelines, diseño web, Instagram, YouTube, templates audiovisuales, merchandising",
-            "en": ""
+            "en": "Visual identity, brand guidelines, web design, Instagram, YouTube, video templates, merchandise"
           }
         },
         {
@@ -2605,12 +2605,12 @@
           "kind": "block",
           "label": {
             "es": "Punto de partida",
-            "en": ""
+            "en": "Starting point"
           },
           "paragraphs": [
             {
               "es": "Alexander Martinez, récord suizo de salto triple, llegó con un logo que quería mantener, pero la marca no iba más allá de eso. La web estaba desactualizada y las redes no tenían un sistema detrás. Había que construir alrededor del logo una marca completa, que transmitiera la energía y la determinación de un atleta de su nivel.",
-              "en": ""
+              "en": "Alexander Martinez, Swiss triple jump record holder, came with an existing logo to keep, but the brand didn't go any further than that. The website was outdated and the social media had no system behind it. A complete brand had to be built around the logo, one that conveyed the energy and determination of an athlete of that caliber."
             }
           ]
         },
@@ -2618,7 +2618,7 @@
           "kind": "section",
           "title": {
             "es": "Logo",
-            "en": ""
+            "en": "Logo"
           },
           "content": [
             {
@@ -2626,7 +2626,7 @@
               "src": "assets/img/cases/ama-studio/logo-isologo-negro.webp",
               "alt": {
                 "es": "Isologo de AMA: las letras A, M y A entre dos líneas cruzadas, con una pantera saltando, en blanco sobre negro",
-                "en": ""
+                "en": "AMA logo: the letters A, M and A between two crossed lines, with a leaping panther, in white on black"
               },
               "shadow": true
             },
@@ -2639,7 +2639,7 @@
                   "src": "assets/img/cases/ama-studio/logo-horizontal-blanco-fondo.webp",
                   "alt": {
                     "es": "Versión horizontal: pantera y AMA con Alexander Martinez Studio debajo, en negro sobre blanco",
-                    "en": ""
+                    "en": "Horizontal version: panther and AMA with Alexander Martinez Studio below, in black on white"
                   },
                   "shadow": true
                 },
@@ -2648,7 +2648,7 @@
                   "src": "assets/img/cases/ama-studio/logo-horizontal-negro-fondo.webp",
                   "alt": {
                     "es": "Versión horizontal en blanco sobre negro",
-                    "en": ""
+                    "en": "Horizontal version in white on black"
                   },
                   "shadow": true
                 }
@@ -2660,7 +2660,7 @@
           "kind": "section",
           "title": {
             "es": "Color",
-            "en": ""
+            "en": "Color"
           },
           "content": [
             {
@@ -2670,14 +2670,14 @@
                 {
                   "name": {
                     "es": "Negro · principal",
-                    "en": ""
+                    "en": "Black · primary"
                   },
                   "hex": "#0D0D08"
                 },
                 {
                   "name": {
                     "es": "Amarillo · acento",
-                    "en": ""
+                    "en": "Yellow · accent"
                   },
                   "hex": "#F4EB6F",
                   "textColor": "#141414"
@@ -2685,18 +2685,18 @@
                 {
                   "name": {
                     "es": "Gris",
-                    "en": ""
+                    "en": "Gray"
                   },
                   "hex": "#606060"
                 },
                 {
                   "name": {
                     "es": "Textura",
-                    "en": ""
+                    "en": "Texture"
                   },
                   "caption": {
                     "es": "Concreto oscuro",
-                    "en": ""
+                    "en": "Dark concrete"
                   },
                   "image": "assets/img/cases/ama-studio/color-textura-concreto.webp"
                 }
@@ -2708,12 +2708,12 @@
           "kind": "block",
           "label": {
             "es": "Qué se hizo",
-            "en": ""
+            "en": "What we did"
           },
           "paragraphs": [
             {
               "es": "Junto a Bretzel ajustamos el logo para que quedara bien construido, sin cambiar lo que significa, y armamos sus variantes para cada aplicación. Sobre esa base diseñé el sistema de marca, que después bajamos a la web, a Instagram, a YouTube y a los templates de video.",
-              "en": ""
+              "en": "Together with Bretzel we refined the logo so it was properly built, without changing what it means, and put together its variations for each application. On that foundation I designed the brand system, which we then rolled out to the website, Instagram, YouTube and the video templates."
             }
           ]
         },
@@ -2721,7 +2721,7 @@
           "kind": "section",
           "title": {
             "es": "Web",
-            "en": ""
+            "en": "Web"
           },
           "content": [
             {
@@ -2735,7 +2735,7 @@
                   "src": "assets/img/cases/ama-studio/web-laptop-home.webp",
                   "alt": {
                     "es": "Home de la web en una laptop: Anytime, Anyplace, No Excuses sobre una foto de entrenamiento, con el isologo a la derecha",
-                    "en": ""
+                    "en": "Website home page on a laptop: Anytime, Anyplace, No Excuses over a training photo, with the logo on the right"
                   },
                   "transparent": true
                 },
@@ -2744,7 +2744,7 @@
                   "src": "assets/img/cases/ama-studio/web-shop-celular.webp",
                   "alt": {
                     "es": "Página de la shop de suplementos en un celular",
-                    "en": ""
+                    "en": "Supplement shop page on a phone"
                   },
                   "transparent": true
                 }
@@ -2760,7 +2760,7 @@
                   "src": "assets/img/cases/ama-studio/web-who-we-are.webp",
                   "alt": {
                     "es": "Sección Who we are, con la presentación de Alexander Martinez",
-                    "en": ""
+                    "en": "Who we are section, introducing Alexander Martinez"
                   },
                   "shadow": true
                 },
@@ -2769,7 +2769,7 @@
                   "src": "assets/img/cases/ama-studio/web-services.webp",
                   "alt": {
                     "es": "Sección Services sobre amarillo: clases grupales, personal training y nutrition coaching",
-                    "en": ""
+                    "en": "Services section on yellow: group classes, personal training and nutrition coaching"
                   },
                   "shadow": true
                 },
@@ -2778,7 +2778,7 @@
                   "src": "assets/img/cases/ama-studio/web-memberships.webp",
                   "alt": {
                     "es": "Sección Memberships con las tarjetas de precios de clases grupales y personal training",
-                    "en": ""
+                    "en": "Memberships section with price cards for group classes and personal training"
                   },
                   "shadow": true
                 },
@@ -2787,7 +2787,7 @@
                   "src": "assets/img/cases/ama-studio/web-personal-training.webp",
                   "alt": {
                     "es": "Página de Personal Training con los paquetes por hora",
-                    "en": ""
+                    "en": "Personal Training page with hourly packages"
                   },
                   "shadow": true
                 },
@@ -2796,7 +2796,7 @@
                   "src": "assets/img/cases/ama-studio/web-rent-studio.webp",
                   "alt": {
                     "es": "Sección Rent our studio con las características del espacio",
-                    "en": ""
+                    "en": "Rent our studio section with the features of the space"
                   },
                   "shadow": true
                 },
@@ -2805,7 +2805,7 @@
                   "src": "assets/img/cases/ama-studio/web-shop.webp",
                   "alt": {
                     "es": "Página Shop en desktop, con una entrenadora junto a los suplementos",
-                    "en": ""
+                    "en": "Shop page on desktop, with a trainer next to the supplements"
                   },
                   "shadow": true
                 }
@@ -2818,7 +2818,7 @@
           "kind": "section",
           "title": {
             "es": "Instagram",
-            "en": ""
+            "en": "Instagram"
           },
           "content": [
             {
@@ -2831,7 +2831,7 @@
                   "src": "assets/img/cases/ama-studio/instagram-perfil-celular.webp",
                   "alt": {
                     "es": "Perfil de AMA Studio en Instagram en un celular, con el feed armado con la identidad",
-                    "en": ""
+                    "en": "AMA Studio's Instagram profile on a phone, with the feed built on the identity"
                   },
                   "transparent": true
                 },
@@ -2840,7 +2840,7 @@
                   "src": "assets/img/cases/ama-studio/instagram-story.webp",
                   "alt": {
                     "es": "Story: Get Fit, Get Strong, Get Healthy sobre la textura oscura, con el logo horizontal",
-                    "en": ""
+                    "en": "Story: Get Fit, Get Strong, Get Healthy on the dark texture, with the horizontal logo"
                   },
                   "shadow": true
                 },
@@ -2853,7 +2853,7 @@
                       "src": "assets/img/cases/ama-studio/instagram-post-1.webp",
                       "alt": {
                         "es": "Post con una pareja entrenando al aire libre y el isologo",
-                        "en": ""
+                        "en": "Post with a couple training outdoors and the logo"
                       },
                       "shadow": true
                     },
@@ -2862,7 +2862,7 @@
                       "src": "assets/img/cases/ama-studio/instagram-post-2.webp",
                       "alt": {
                         "es": "Post: Get Fit, Get Strong, Get Healthy sobre concreto claro",
-                        "en": ""
+                        "en": "Post: Get Fit, Get Strong, Get Healthy on light concrete"
                       },
                       "shadow": true
                     }
@@ -2876,7 +2876,7 @@
           "kind": "section",
           "title": {
             "es": "YouTube",
-            "en": ""
+            "en": "YouTube"
           },
           "content": [
             {
@@ -2888,7 +2888,7 @@
                   "src": "assets/img/cases/ama-studio/youtube-banner-1.webp",
                   "alt": {
                     "es": "Banner del canal: It only takes one person to change your life, you",
-                    "en": ""
+                    "en": "Channel banner: It only takes one person to change your life, you"
                   },
                   "shadow": true
                 },
@@ -2897,7 +2897,7 @@
                   "src": "assets/img/cases/ama-studio/youtube-banner-2.webp",
                   "alt": {
                     "es": "Banner del canal: Anytime anyplace, no excuses",
-                    "en": ""
+                    "en": "Channel banner: Anytime anyplace, no excuses"
                   },
                   "shadow": true
                 }
@@ -2914,7 +2914,7 @@
                   "src": "assets/img/cases/ama-studio/youtube-canal-imac.webp",
                   "alt": {
                     "es": "Canal AMA Studio by Alexander Martinez en un iMac, con la grilla de videos",
-                    "en": ""
+                    "en": "AMA Studio by Alexander Martinez channel on an iMac, with the video grid"
                   },
                   "transparent": true
                 },
@@ -2926,7 +2926,7 @@
                       "src": "assets/img/cases/ama-studio/youtube-miniatura-fullbody.webp",
                       "alt": {
                         "es": "Miniatura: 30 min Fullbody with Alexander Martinez",
-                        "en": ""
+                        "en": "Thumbnail: 30 min Fullbody with Alexander Martinez"
                       },
                       "shadow": true
                     },
@@ -2935,7 +2935,7 @@
                       "src": "assets/img/cases/ama-studio/youtube-miniatura-insane-gap.webp",
                       "alt": {
                         "es": "Miniatura: 20 min Insane Gap with Ana",
-                        "en": ""
+                        "en": "Thumbnail: 20 min Insane Gap with Ana"
                       },
                       "shadow": true
                     }
@@ -2949,7 +2949,7 @@
           "kind": "section",
           "title": {
             "es": "Merchandising",
-            "en": ""
+            "en": "Merchandise"
           },
           "content": [
             {
@@ -2963,7 +2963,7 @@
                   "src": "assets/img/cases/ama-studio/indumentaria-remera.webp",
                   "alt": {
                     "es": "Remera negra con detalles amarillos y el isologo en la espalda, en el gimnasio",
-                    "en": ""
+                    "en": "Black T-shirt with yellow details and the logo on the back, at the gym"
                   },
                   "transparent": true
                 },
@@ -2972,7 +2972,7 @@
                   "src": "assets/img/cases/ama-studio/indumentaria-pesa-rusa.webp",
                   "alt": {
                     "es": "Pesa rusa negra con el isologo",
-                    "en": ""
+                    "en": "Black kettlebell with the logo"
                   },
                   "transparent": true
                 }
@@ -2984,16 +2984,16 @@
       "result": {
         "label": {
           "es": "Resultado",
-          "en": ""
+          "en": "Result"
         },
         "text": {
           "es": "El logo que Alexander quería mantener hoy tiene detrás una marca completa y el sistema que la sostiene.",
-          "en": ""
+          "en": "The logo Alexander wanted to keep now has a complete brand behind it, and the system that holds it up."
         },
         "quote": {
           "text": {
             "es": "Ustedes lo que han hecho es magia.",
-            "en": ""
+            "en": "What you've done is magic."
           },
           "author": "Alexander Martinez",
           "source": "AMA Studio"
@@ -3002,7 +3002,7 @@
       "closingQuote": {
         "text": {
           "es": "Es más de lo que esperaba.",
-          "en": ""
+          "en": "It's more than I expected."
         },
         "author": "Alexander Martinez",
         "source": "AMA Studio"
