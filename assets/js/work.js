@@ -418,7 +418,8 @@ function rationaleModule(item, lang) {
 
   const group = (words, className) => {
     const text = el("p", className);
-    words.forEach((word, i) => {
+    // `hideIn` saca una palabra de un idioma donde no dice lo mismo
+    words.filter((word) => !word.hideIn?.includes(lang)).forEach((word, i) => {
       if (i) text.append(document.createElement("br"));
       text.append(document.createTextNode(pick(word, lang)));
     });

@@ -759,7 +759,7 @@
       "order": 2,
       "client": {
         "es": "Mammina Fit",
-        "en": ""
+        "en": "Mammina Fit"
       },
       "url": "https://mamminafit.com",
       "title": {
@@ -768,11 +768,11 @@
       },
       "eyebrow": {
         "es": "Caso · Bretzel Brand Lab",
-        "en": ""
+        "en": "Case study · Bretzel Brand Lab"
       },
       "oneLiner": {
         "es": "Rebranding y web de un proyecto de fitness para mamás en Merano",
-        "en": ""
+        "en": "Rebrand and website for a fitness project for moms in Merano"
       },
       "role": {
         "es": "Brand Designer",
@@ -827,7 +827,7 @@
           "wide": true,
           "value": {
             "es": "Identidad visual, brand guidelines, diseño web, retoque fotográfico, merchandising",
-            "en": ""
+            "en": "Visual identity, brand guidelines, web design, photo retouching, merchandise"
           }
         },
         {
@@ -846,12 +846,12 @@
           "kind": "block",
           "label": {
             "es": "Punto de partida",
-            "en": ""
+            "en": "Starting point"
           },
           "paragraphs": [
             {
               "es": "Liudmila Sivila arrancó Mammina Fit para entrenar a mamás, online y en persona. Tenía la idea clara, pero la marca, la manera de organizar las clases y su presencia en internet todavía estaban por resolverse. El pedido: una actualización sutil de su logo.",
-              "en": ""
+              "en": "Liudmila Sivila started Mammina Fit to train moms, both online and in person. She had a clear idea, but the brand, the way classes were organized and her online presence were still to be worked out. The brief: a subtle update of her logo."
             }
           ]
         },
@@ -859,7 +859,7 @@
           "kind": "section",
           "title": {
             "es": "El logo anterior",
-            "en": ""
+            "en": "The previous logo"
           },
           "content": [
             {
@@ -873,18 +873,18 @@
                     "src": "assets/img/cases/mammina/logo-anterior.png",
                     "alt": {
                       "es": "Logo anterior de Mammina Fit: círculo amarillo con zapatilla, mancuerna y el nombre en arco",
-                      "en": ""
+                      "en": "Previous Mammina Fit logo: yellow circle with a sneaker, a dumbbell and the name in an arc"
                     }
                   },
                   "imageWidth": "72%",
                   "ratio": "1/1",
                   "title": {
                     "es": "Logo anterior",
-                    "en": ""
+                    "en": "Previous logo"
                   },
                   "text": {
                     "es": "El nombre en arco, chico y descentrado, con mucho espacio vacío.",
-                    "en": ""
+                    "en": "The name set in an arc, small and off-center, with a lot of empty space."
                   }
                 },
                 {
@@ -894,18 +894,18 @@
                     "src": "assets/img/cases/mammina/logo-actualizacion.png",
                     "alt": {
                       "es": "Actualización sutil del logo: el nombre centrado y con más cuerpo, enmarcado en un anillo",
-                      "en": ""
+                      "en": "Subtle logo update: the name centered and bolder, framed by a ring"
                     }
                   },
                   "imageWidth": "72%",
                   "ratio": "1/1",
                   "title": {
                     "es": "Actualización sutil",
-                    "en": ""
+                    "en": "Subtle update"
                   },
                   "text": {
                     "es": "La versión que se pidió, sobre la misma idea.",
-                    "en": ""
+                    "en": "The version that was requested, built on the same idea."
                   }
                 },
                 {
@@ -914,31 +914,31 @@
                     {
                       "title": {
                         "es": "Darle más cuerpo al nombre y centrarlo",
-                        "en": ""
+                        "en": "Make the name bolder and center it"
                       },
                       "text": {
                         "es": "Mejora la lectura.",
-                        "en": ""
+                        "en": "Improves readability."
                       }
                     },
                     {
                       "title": {
                         "es": "Maximizar el espacio",
-                        "en": ""
+                        "en": "Make the most of the space"
                       },
                       "text": {
                         "es": "Evita grandes vacíos y le da más protagonismo al logo.",
-                        "en": ""
+                        "en": "Avoids large gaps and gives the logo more presence."
                       }
                     },
                     {
                       "title": {
                         "es": "Enmarcar el contenido",
-                        "en": ""
+                        "en": "Frame the content"
                       },
                       "text": {
                         "es": "Orienta la vista y completa la forma.",
-                        "en": ""
+                        "en": "Guides the eye and completes the shape."
                       }
                     }
                   ]
@@ -955,7 +955,7 @@
                   "ok": true,
                   "caption": {
                     "es": "Espacios grandes: funciona.",
-                    "en": ""
+                    "en": "Large spaces: it works."
                   }
                 },
                 {
@@ -963,7 +963,7 @@
                   "ok": false,
                   "caption": {
                     "es": "Espacios horizontales: pierde proporción.",
-                    "en": ""
+                    "en": "Horizontal spaces: it loses proportion."
                   }
                 },
                 {
@@ -971,7 +971,7 @@
                   "ok": false,
                   "caption": {
                     "es": "Espacios pequeños: no se lee.",
-                    "en": ""
+                    "en": "Small spaces: it can't be read."
                   }
                 }
               ]
@@ -982,16 +982,16 @@
           "kind": "block",
           "label": {
             "es": "Qué se hizo",
-            "en": ""
+            "en": "What we did"
           },
           "paragraphs": [
             {
               "es": "Junto a Bretzel hicimos esa actualización, pero al trabajarla vi que un ajuste no iba a resolver lo que fallaba: el logo perdía proporción en espacios horizontales y no se leía en los chicos. Por eso desarrollamos también una marca nueva, le pedimos permiso a Liudmila para mostrársela sin compromiso en una llamada, y fue la que eligió.",
-              "en": ""
+              "en": "Together with Bretzel we made that update, but while working on it I saw that a tweak wasn't going to fix what was failing: the logo lost proportion in horizontal spaces and couldn't be read in small ones. So we also developed a new brand, asked Liudmila if we could show it to her on a call with no commitment, and it was the one she chose."
             },
             {
               "es": "Para el concepto partí de la mujer, en la que conviven su ternura como madre y toda su fortaleza, y desde ahí construimos la identidad.",
-              "en": ""
+              "en": "For the concept I started from the woman, who holds both a mother's tenderness and all her strength, and we built the identity from there."
             }
           ]
         },
@@ -999,7 +999,7 @@
           "kind": "section",
           "title": {
             "es": "Racional",
-            "en": ""
+            "en": "Rationale"
           },
           "content": [
             {
@@ -1007,34 +1007,40 @@
               "left": [
                 {
                   "es": "Amor",
-                  "en": ""
+                  "en": "Love"
                 },
                 {
                   "es": "Ternura",
-                  "en": ""
+                  "en": "Tenderness"
                 },
                 {
                   "es": "Delicadeza",
-                  "en": ""
+                  "en": "Delicacy",
+                  "hideIn": [
+                    "en"
+                  ]
                 }
               ],
               "right": [
                 {
                   "es": "Energía",
-                  "en": ""
+                  "en": "Energy"
                 },
                 {
                   "es": "Fortaleza",
-                  "en": ""
+                  "en": "Strength"
                 },
                 {
                   "es": "Templanza",
-                  "en": ""
+                  "en": "Composure",
+                  "hideIn": [
+                    "en"
+                  ]
                 }
               ],
               "result": {
                 "es": "Mujer",
-                "en": ""
+                "en": "Woman"
               }
             },
             {
@@ -1042,28 +1048,28 @@
               "src": "assets/img/cases/mammina/logo-color.svg",
               "alt": {
                 "es": "Logo de Mammina Fit: Mammina en bold amarillo y fit en cursiva lavanda",
-                "en": ""
+                "en": "Mammina Fit logo: Mammina in yellow bold and fit in lavender script"
               },
               "background": "#150129",
               "parts": [
                 {
                   "label": {
                     "es": "Mammina",
-                    "en": ""
+                    "en": "Mammina"
                   },
                   "text": {
                     "es": "Bold, trazo firme y ángulos fuertes: energía, fortaleza y templanza.",
-                    "en": ""
+                    "en": "Bold, firm strokes and strong angles: energy and strength."
                   }
                 },
                 {
                   "label": {
                     "es": "Fit",
-                    "en": ""
+                    "en": "Fit"
                   },
                   "text": {
                     "es": "Trazo a mano, curvas suaves y bordes redondeados: amor, ternura y delicadeza.",
-                    "en": ""
+                    "en": "Hand-drawn strokes, soft curves and rounded edges: love and tenderness."
                   }
                 }
               ]
@@ -1074,7 +1080,7 @@
           "kind": "section",
           "title": {
             "es": "Identidad",
-            "en": ""
+            "en": "Identity"
           },
           "content": [
             {
@@ -1087,7 +1093,7 @@
                   "bg": "#150129",
                   "alt": {
                     "es": "Logo en color sobre fondo oscuro",
-                    "en": ""
+                    "en": "Color logo on a dark background"
                   }
                 },
                 {
@@ -1095,7 +1101,7 @@
                   "bg": "#ffcf52",
                   "alt": {
                     "es": "Logo en violeta oscuro sobre amarillo",
-                    "en": ""
+                    "en": "Dark purple logo on yellow"
                   }
                 },
                 {
@@ -1103,7 +1109,7 @@
                   "bg": "#000000",
                   "alt": {
                     "es": "Logo en blanco sobre negro",
-                    "en": ""
+                    "en": "White logo on black"
                   }
                 },
                 {
@@ -1111,7 +1117,7 @@
                   "bg": "#fcfcfc",
                   "alt": {
                     "es": "Logo en violeta oscuro sobre blanco",
-                    "en": ""
+                    "en": "Dark purple logo on white"
                   }
                 }
               ]
@@ -1126,7 +1132,7 @@
                   "bg": "#fcfcfc",
                   "alt": {
                     "es": "Isotipo MF en color sobre blanco",
-                    "en": ""
+                    "en": "Color MF mark on white"
                   }
                 },
                 {
@@ -1134,7 +1140,7 @@
                   "bg": "#ffcf52",
                   "alt": {
                     "es": "Isotipo MF en violeta oscuro sobre amarillo",
-                    "en": ""
+                    "en": "Dark purple MF mark on yellow"
                   }
                 },
                 {
@@ -1142,7 +1148,7 @@
                   "bg": "#150129",
                   "alt": {
                     "es": "Isotipo MF en color sobre fondo oscuro",
-                    "en": ""
+                    "en": "Color MF mark on a dark background"
                   }
                 },
                 {
@@ -1150,7 +1156,7 @@
                   "bg": "#000000",
                   "alt": {
                     "es": "Isotipo MF en blanco sobre negro",
-                    "en": ""
+                    "en": "White MF mark on black"
                   }
                 }
               ]
@@ -1161,7 +1167,7 @@
           "kind": "section",
           "title": {
             "es": "Color",
-            "en": ""
+            "en": "Color"
           },
           "content": [
             {
@@ -1170,13 +1176,13 @@
                 "family": "Lexend",
                 "weights": {
                   "es": "Light, Regular y Bold",
-                  "en": ""
+                  "en": "Light, Regular and Bold"
                 }
               },
               "main": {
                 "name": {
                   "es": "Amarillo · principal",
-                  "en": ""
+                  "en": "Yellow · primary"
                 },
                 "hex": "#FFCF52"
               },
@@ -1184,14 +1190,14 @@
                 {
                   "name": {
                     "es": "Lavanda · acento",
-                    "en": ""
+                    "en": "Lavender · accent"
                   },
                   "hex": "#CB9DF1"
                 },
                 {
                   "name": {
                     "es": "Celeste · acento",
-                    "en": ""
+                    "en": "Light blue · accent"
                   },
                   "hex": "#11BBEF"
                 }
@@ -1200,14 +1206,14 @@
                 {
                   "name": {
                     "es": "Claro",
-                    "en": ""
+                    "en": "Light"
                   },
                   "hex": "#FCFCFC"
                 },
                 {
                   "name": {
                     "es": "Oscuro",
-                    "en": ""
+                    "en": "Dark"
                   },
                   "hex": "#150129",
                   "light": true
@@ -1216,11 +1222,11 @@
               "proportions": {
                 "label": {
                   "es": "Proporciones",
-                  "en": ""
+                  "en": "Proportions"
                 },
                 "text": {
                   "es": "El amarillo domina, los fondos claros dan aire y los acentos aparecen en detalles.",
-                  "en": ""
+                  "en": "Yellow dominates, light backgrounds give it room to breathe and the accents show up in details."
                 },
                 "bar": [
                   {
@@ -1252,7 +1258,7 @@
           "kind": "section",
           "title": {
             "es": "Elementos gráficos",
-            "en": ""
+            "en": "Graphic elements"
           },
           "content": [
             {
@@ -1265,7 +1271,7 @@
                       "src": "assets/img/cases/mammina/forma-circulo.svg",
                       "alt": {
                         "es": "Círculo amarillo",
-                        "en": ""
+                        "en": "Yellow circle"
                       }
                     },
                     {
@@ -1273,17 +1279,17 @@
                       "src": "assets/img/cases/mammina/forma-triangulo.svg",
                       "alt": {
                         "es": "Triángulo amarillo",
-                        "en": ""
+                        "en": "Yellow triangle"
                       }
                     }
                   ],
                   "label": {
                     "es": "Figuras geométricas",
-                    "en": ""
+                    "en": "Geometric shapes"
                   },
                   "text": {
                     "es": "Estructura, disciplina y fuerza.",
-                    "en": ""
+                    "en": "Structure, discipline and strength."
                   }
                 },
                 {
@@ -1293,7 +1299,7 @@
                       "src": "assets/img/cases/mammina/forma-ondas.svg",
                       "alt": {
                         "es": "Ondas lavanda",
-                        "en": ""
+                        "en": "Lavender waves"
                       },
                       "width": "42%"
                     },
@@ -1302,17 +1308,17 @@
                       "src": "assets/img/cases/mammina/forma-espiral.svg",
                       "alt": {
                         "es": "Espiral celeste",
-                        "en": ""
+                        "en": "Light blue spiral"
                       }
                     }
                   ],
                   "label": {
                     "es": "Líneas curvas",
-                    "en": ""
+                    "en": "Curved lines"
                   },
                   "text": {
                     "es": "Fluidez, movimiento, energía y alegría.",
-                    "en": ""
+                    "en": "Flow, movement, energy and joy."
                   }
                 },
                 {
@@ -1322,7 +1328,7 @@
                       "src": "assets/img/cases/mammina/forma-chevrons.svg",
                       "alt": {
                         "es": "Chevrons ascendentes lavanda",
-                        "en": ""
+                        "en": "Lavender ascending chevrons"
                       }
                     },
                     {
@@ -1330,17 +1336,17 @@
                       "src": "assets/img/cases/mammina/forma-flechas.svg",
                       "alt": {
                         "es": "Triángulos ascendentes celestes",
-                        "en": ""
+                        "en": "Light blue ascending triangles"
                       }
                     }
                   ],
                   "label": {
                     "es": "Composiciones ascendentes",
-                    "en": ""
+                    "en": "Ascending compositions"
                   },
                   "text": {
                     "es": "Motivación, crecimiento y transformación.",
-                    "en": ""
+                    "en": "Motivation, growth and transformation."
                   }
                 },
                 {
@@ -1351,17 +1357,17 @@
                       "src": "assets/img/cases/mammina/transicion-encastre.png",
                       "alt": {
                         "es": "Transición de encastre en lavanda",
-                        "en": ""
+                        "en": "Lavender interlocking transition"
                       }
                     }
                   ],
                   "label": {
                     "es": "Transiciones",
-                    "en": ""
+                    "en": "Transitions"
                   },
                   "text": {
                     "es": "Un borde de encastre, como el de un rompecabezas, que habla de unidad, conexión y cuidado.",
-                    "en": ""
+                    "en": "An interlocking edge, like a jigsaw piece, that speaks of unity, connection and care."
                   }
                 }
               ]
@@ -1377,11 +1383,11 @@
               "type": "textRow",
               "label": {
                 "es": "Todo junto",
-                "en": ""
+                "en": "All together"
               },
               "text": {
                 "es": "La tipografía, la paleta y las formas acompañan a Liudmila en cada pieza.",
-                "en": ""
+                "en": "The typography, palette and shapes support Liudmila in every piece."
               }
             },
             {
@@ -1405,7 +1411,7 @@
                       "src": "assets/img/cases/mammina/compo-laptop.webp",
                       "alt": {
                         "es": "Liudmila sale de la pantalla de una laptop con la web de Mammina Fit",
-                        "en": ""
+                        "en": "Liudmila stepping out of a laptop screen showing the Mammina Fit website"
                       },
                       "width": "84%",
                       "marginLeft": "6%",
@@ -1445,7 +1451,7 @@
                       "src": "assets/img/cases/mammina/compo-hero.webp",
                       "alt": {
                         "es": "Liudmila con mancuernas sobre el triángulo amarillo de la marca",
-                        "en": ""
+                        "en": "Liudmila holding dumbbells over the brand's yellow triangle"
                       },
                       "width": "76%",
                       "z": 1,
@@ -1461,12 +1467,12 @@
           "kind": "block",
           "label": {
             "es": "Web",
-            "en": ""
+            "en": "Web"
           },
           "paragraphs": [
             {
               "es": "Con la marca definida, diseñamos el sitio y le sumamos reservas y pagos online.",
-              "en": ""
+              "en": "With the brand defined, we designed the website and added online booking and payments."
             }
           ]
         },
@@ -1474,7 +1480,7 @@
           "kind": "section",
           "title": {
             "es": "Web",
-            "en": ""
+            "en": "Web"
           },
           "content": [
             {
@@ -1484,7 +1490,7 @@
                 "src": "assets/img/cases/mammina/web-laptop.webp",
                 "alt": {
                   "es": "Home de mamminafit.com en una laptop",
-                  "en": ""
+                  "en": "mamminafit.com home page on a laptop"
                 }
               },
               "cards": [
@@ -1493,7 +1499,7 @@
                   "src": "assets/img/cases/mammina/web-home-room.webp",
                   "alt": {
                     "es": "Sección The Room en la home",
-                    "en": ""
+                    "en": "The Room section on the home page"
                   }
                 },
                 {
@@ -1501,7 +1507,7 @@
                   "src": "assets/img/cases/mammina/web-home-method.webp",
                   "alt": {
                     "es": "Sección MF Method en la home",
-                    "en": ""
+                    "en": "MF Method section on the home page"
                   }
                 },
                 {
@@ -1509,7 +1515,7 @@
                   "src": "assets/img/cases/mammina/web-method-recorrido.webp",
                   "alt": {
                     "es": "Página MF Method: un recorrido exclusivo con plazas limitadas",
-                    "en": ""
+                    "en": "MF Method page: an exclusive program with limited spots"
                   }
                 },
                 {
@@ -1517,7 +1523,7 @@
                   "src": "assets/img/cases/mammina/web-room-hero.webp",
                   "alt": {
                     "es": "Página The Room: clases grupales en vivo online",
-                    "en": ""
+                    "en": "The Room page: live online group classes"
                   }
                 },
                 {
@@ -1525,7 +1531,7 @@
                   "src": "assets/img/cases/mammina/web-room-clases.webp",
                   "alt": {
                     "es": "Página The Room: elección de clase y galería de fotos",
-                    "en": ""
+                    "en": "The Room page: class selection and photo gallery"
                   }
                 },
                 {
@@ -1533,7 +1539,7 @@
                   "src": "assets/img/cases/mammina/web-room-fitness-yoga.webp",
                   "alt": {
                     "es": "Página The Room: tarjetas de Fitness y Yoga",
-                    "en": ""
+                    "en": "The Room page: Fitness and Yoga cards"
                   }
                 }
               ],
@@ -1542,7 +1548,7 @@
                 "src": "assets/img/cases/mammina/web-celular.webp",
                 "alt": {
                   "es": "Página The Room en un celular",
-                  "en": ""
+                  "en": "The Room page on a phone"
                 }
               }
             }
@@ -1552,7 +1558,7 @@
           "kind": "section",
           "title": {
             "es": "Aplicaciones",
-            "en": ""
+            "en": "Applications"
           },
           "content": [
             {
@@ -1564,7 +1570,7 @@
                   "src": "assets/img/cases/mammina/app-botellas.webp",
                   "alt": {
                     "es": "Botellas deportivas de Mammina Fit en violeta oscuro y amarillo",
-                    "en": ""
+                    "en": "Mammina Fit sports bottles in dark purple and yellow"
                   },
                   "width": "72%"
                 },
@@ -1573,7 +1579,7 @@
                   "src": "assets/img/cases/mammina/app-mochila.webp",
                   "alt": {
                     "es": "Mochila amarilla de Mammina Fit con el borde de encastre en lavanda",
-                    "en": ""
+                    "en": "Yellow Mammina Fit backpack with the lavender interlocking edge"
                   },
                   "width": "100%"
                 }
@@ -1585,16 +1591,16 @@
       "result": {
         "label": {
           "es": "Resultado",
-          "en": ""
+          "en": "Result"
         },
         "text": {
           "es": "La idea de Liudmila se convirtió en un negocio en marcha, con una marca que ahora funciona en cualquier espacio.",
-          "en": ""
+          "en": "Liudmila's idea became a business up and running, with a brand that now works in any space."
         },
         "quote": {
           "text": {
             "es": "Ellos han sido los creadores, los que le han dado prácticamente vida, han materializado mi proyecto de fitness online y en presencia.",
-            "en": ""
+            "en": "They were the creators, the ones who practically brought it to life; they turned my online and in-person fitness project into something real."
           },
           "author": "Liudmila Sivila",
           "source": "Mammina Fit"
