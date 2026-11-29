@@ -3014,7 +3014,7 @@
       "order": 5,
       "client": {
         "es": "Dr. Caroline Wilson",
-        "en": ""
+        "en": "Dr. Caroline Wilson"
       },
       "url": "https://www.zahnarztpraxis-wilson.de",
       "title": {
@@ -3027,11 +3027,11 @@
       ],
       "eyebrow": {
         "es": "Caso · Bretzel Brand Lab",
-        "en": ""
+        "en": "Case study · Bretzel Brand Lab"
       },
       "oneLiner": {
         "es": "Rebranding, web y redes de un consultorio odontológico en Ravensburg",
-        "en": ""
+        "en": "Rebrand, website and social media for a dental practice in Ravensburg"
       },
       "role": {
         "es": "Brand Designer",
@@ -3088,7 +3088,7 @@
           "wide": true,
           "value": {
             "es": "Identidad visual, brand guidelines, papelería, diseño web, redes",
-            "en": ""
+            "en": "Visual identity, brand guidelines, stationery, web design, social media"
           }
         },
         {
@@ -3107,12 +3107,12 @@
           "kind": "block",
           "label": {
             "es": "Punto de partida",
-            "en": ""
+            "en": "Starting point"
           },
           "paragraphs": [
             {
               "es": "Caroline Wilson heredó de su madre el consultorio y, con él, un logo que lo acompañaba desde hacía veinte años. Quería renovar la marca sin borrar lo que ese logo ya significaba para los pacientes.",
-              "en": ""
+              "en": "Caroline Wilson inherited the practice from her mother and, with it, a logo that had been part of it for twenty years. She wanted to refresh the brand without erasing what that logo already meant to patients."
             }
           ]
         },
@@ -3120,7 +3120,7 @@
           "kind": "section",
           "title": {
             "es": "Logo original",
-            "en": ""
+            "en": "Original logo"
           },
           "content": [
             {
@@ -3133,7 +3133,7 @@
                   "src": "assets/img/cases/carol-wilson/logo-original.webp",
                   "alt": {
                     "es": "Logo original: diente de trazo gris con el texto Zahnarztpraxis Dr. Susanne Cernovsky",
-                    "en": ""
+                    "en": "Original logo: a tooth drawn in a gray line with the text Zahnarztpraxis Dr. Susanne Cernovsky"
                   },
                   "box": "white",
                   "boxRatio": "16/10",
@@ -3146,11 +3146,11 @@
                   "type": "note",
                   "title": {
                     "es": "Zahnarztpraxis Dr. Susanne Cernovsky",
-                    "en": ""
+                    "en": "Zahnarztpraxis Dr. Susanne Cernovsky"
                   },
                   "text": {
                     "es": "La marca con la que funcionó el consultorio hasta entonces.",
-                    "en": ""
+                    "en": "The brand the practice had operated under until then."
                   }
                 }
               ]
@@ -3161,12 +3161,12 @@
           "kind": "block",
           "label": {
             "es": "Qué se hizo",
-            "en": ""
+            "en": "What we did"
           },
           "paragraphs": [
             {
               "es": "Junto a Bretzel exploramos seis caminos y elegimos el que conservaba la forma del diente original, con un trazo más fino y el nombre de la doctora por delante.",
-              "en": ""
+              "en": "Together with Bretzel we explored six routes and chose the one that kept the shape of the original tooth, with a finer line and the doctor's name up front."
             }
           ]
         },
@@ -3174,11 +3174,11 @@
           "kind": "section",
           "title": {
             "es": "Propuesta",
-            "en": ""
+            "en": "Proposal"
           },
           "intro": {
             "es": "Los seis caminos que presentamos. La identidad final parte de la opción 1.",
-            "en": ""
+            "en": "The six routes we presented. The final identity grew out of option 1."
           },
           "content": [
             {
@@ -3191,13 +3191,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-1.webp",
                   "alt": {
                     "es": "Opción 1: diente de línea fina en turquesa con Dr. Caroline Wilson, Zahnarztpraxis",
-                    "en": ""
+                    "en": "Option 1: fine-line tooth in turquoise with Dr. Caroline Wilson, Zahnarztpraxis"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 1 · elegida",
-                    "en": ""
+                    "en": "Option 1 · chosen"
                   },
                   "highlight": true
                 },
@@ -3206,13 +3206,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-2.webp",
                   "alt": {
                     "es": "Opción 2: diente de contorno en azul con Caroline Wilson",
-                    "en": ""
+                    "en": "Option 2: outline tooth in blue with Caroline Wilson"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 2",
-                    "en": ""
+                    "en": "Option 2"
                   }
                 },
                 {
@@ -3220,13 +3220,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-3.webp",
                   "alt": {
                     "es": "Opción 3: las letras C y W forman un diente, en violeta",
-                    "en": ""
+                    "en": "Option 3: the letters C and W form a tooth, in purple"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 3",
-                    "en": ""
+                    "en": "Option 3"
                   }
                 },
                 {
@@ -3234,13 +3234,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-4.webp",
                   "alt": {
                     "es": "Opción 4: la parte superior del diente sobre el nombre en letra manuscrita",
-                    "en": ""
+                    "en": "Option 4: the top of the tooth above the name in handwritten lettering"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 4",
-                    "en": ""
+                    "en": "Option 4"
                   }
                 },
                 {
@@ -3248,13 +3248,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-5.webp",
                   "alt": {
                     "es": "Opción 5: diente lleno con formas superpuestas en azul y verde",
-                    "en": ""
+                    "en": "Option 5: solid tooth with overlapping shapes in blue and green"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 5",
-                    "en": ""
+                    "en": "Option 5"
                   }
                 },
                 {
@@ -3262,13 +3262,13 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-opcion-6.webp",
                   "alt": {
                     "es": "Opción 6: diente lleno en turquesa con el nombre en violeta",
-                    "en": ""
+                    "en": "Option 6: solid turquoise tooth with the name in purple"
                   },
                   "box": "white",
                   "boxRatio": "4/3",
                   "caption": {
                     "es": "Opción 6",
-                    "en": ""
+                    "en": "Option 6"
                   }
                 }
               ]
@@ -3277,7 +3277,7 @@
               "type": "subheading",
               "text": {
                 "es": "Aplicaciones presentadas en la propuesta",
-                "en": ""
+                "en": "Applications presented in the proposal"
               }
             },
             {
@@ -3289,7 +3289,7 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-ambo.webp",
                   "alt": {
                     "es": "Ambo turquesa con el logo bordado en el bolsillo",
-                    "en": ""
+                    "en": "Turquoise scrubs with the logo embroidered on the pocket"
                   },
                   "transparent": true
                 },
@@ -3298,7 +3298,7 @@
                   "src": "assets/img/cases/carol-wilson/propuesta-vinilo-puerta.webp",
                   "alt": {
                     "es": "Vinilo con el logo en la puerta de vidrio del consultorio",
-                    "en": ""
+                    "en": "Logo decal on the practice's glass door"
                   },
                   "transparent": true
                 }
@@ -3310,7 +3310,7 @@
           "kind": "section",
           "title": {
             "es": "Identidad",
-            "en": ""
+            "en": "Identity"
           },
           "content": [
             {
@@ -3321,7 +3321,7 @@
                   "src": "assets/img/cases/carol-wilson/logo-blanco-sobre-turquesa.svg",
                   "alt": {
                     "es": "Logo de Dr. Caroline Wilson Zahnarztpraxis en blanco sobre turquesa",
-                    "en": ""
+                    "en": "Dr. Caroline Wilson Zahnarztpraxis logo in white on turquoise"
                   }
                 },
                 {
@@ -3334,7 +3334,7 @@
                       "src": "assets/img/cases/carol-wilson/logo-color.svg",
                       "alt": {
                         "es": "Logo en turquesa y gris sobre blanco",
-                        "en": ""
+                        "en": "Logo in turquoise and gray on white"
                       },
                       "background": "#ffffff"
                     },
@@ -3343,7 +3343,7 @@
                       "src": "assets/img/cases/carol-wilson/logo-verde-sobre-turquesa.svg",
                       "alt": {
                         "es": "Logo en verde oscuro sobre turquesa",
-                        "en": ""
+                        "en": "Logo in dark green on turquoise"
                       }
                     },
                     {
@@ -3351,7 +3351,7 @@
                       "src": "assets/img/cases/carol-wilson/logo-blanco-sobre-negro.svg",
                       "alt": {
                         "es": "Logo en blanco sobre negro",
-                        "en": ""
+                        "en": "Logo in white on black"
                       }
                     }
                   ]
@@ -3364,7 +3364,7 @@
           "kind": "section",
           "title": {
             "es": "Color y tipografía",
-            "en": ""
+            "en": "Color and typography"
           },
           "content": [
             {
@@ -3374,21 +3374,21 @@
                 {
                   "name": {
                     "es": "Turquesa · principal",
-                    "en": ""
+                    "en": "Turquoise · primary"
                   },
                   "hex": "#009F97"
                 },
                 {
                   "name": {
                     "es": "Verde oscuro · secundario",
-                    "en": ""
+                    "en": "Dark green · secondary"
                   },
                   "hex": "#005952"
                 },
                 {
                   "name": {
                     "es": "Gris",
-                    "en": ""
+                    "en": "Gray"
                   },
                   "hex": "#606060"
                 }
@@ -3398,7 +3398,7 @@
               "type": "note",
               "text": {
                 "es": "Las paletas de la propuesta salieron de los colores más usados en los uniformes médicos. La marca se quedó con el turquesa.",
-                "en": ""
+                "en": "The palettes in the proposal came from the most common colors in medical uniforms. The brand stuck with turquoise."
               }
             },
             {
@@ -3410,7 +3410,7 @@
                 {
                   "label": {
                     "es": "Poppins Bold",
-                    "en": ""
+                    "en": "Poppins Bold"
                   },
                   "samples": [
                     {
@@ -3425,7 +3425,7 @@
                 {
                   "label": {
                     "es": "Poppins Regular y Light",
-                    "en": ""
+                    "en": "Poppins Regular and Light"
                   },
                   "samples": [
                     {
@@ -3446,7 +3446,7 @@
               "type": "subheading",
               "text": {
                 "es": "Íconos de servicios",
-                "en": ""
+                "en": "Service icons"
               }
             },
             {
@@ -3460,7 +3460,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-profilaxis.svg",
                   "alt": {
                     "es": "Ícono de profilaxis",
-                    "en": ""
+                    "en": "Prophylaxis icon"
                   }
                 },
                 {
@@ -3468,7 +3468,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-conservacion.svg",
                   "alt": {
                     "es": "Ícono de conservación dental",
-                    "en": ""
+                    "en": "Tooth preservation icon"
                   }
                 },
                 {
@@ -3476,7 +3476,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-funcional.svg",
                   "alt": {
                     "es": "Ícono de terapia funcional",
-                    "en": ""
+                    "en": "Functional therapy icon"
                   }
                 },
                 {
@@ -3484,7 +3484,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-estetica.svg",
                   "alt": {
                     "es": "Ícono de odontología estética",
-                    "en": ""
+                    "en": "Cosmetic dentistry icon"
                   }
                 },
                 {
@@ -3492,7 +3492,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-protesis.svg",
                   "alt": {
                     "es": "Ícono de prótesis dental",
-                    "en": ""
+                    "en": "Dental prosthetics icon"
                   }
                 },
                 {
@@ -3500,7 +3500,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-implantologia.svg",
                   "alt": {
                     "es": "Ícono de implantología",
-                    "en": ""
+                    "en": "Implantology icon"
                   }
                 },
                 {
@@ -3508,7 +3508,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-cirugia.svg",
                   "alt": {
                     "es": "Ícono de cirugía",
-                    "en": ""
+                    "en": "Surgery icon"
                   }
                 },
                 {
@@ -3516,7 +3516,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-odontopediatria.svg",
                   "alt": {
                     "es": "Ícono de odontopediatría",
-                    "en": ""
+                    "en": "Pediatric dentistry icon"
                   }
                 },
                 {
@@ -3524,7 +3524,7 @@
                   "src": "assets/img/cases/carol-wilson/icono-ansiedad.svg",
                   "alt": {
                     "es": "Ícono de tratamiento para pacientes con ansiedad",
-                    "en": ""
+                    "en": "Anxious patient treatment icon"
                   }
                 }
               ]
@@ -3535,12 +3535,12 @@
           "kind": "block",
           "label": {
             "es": "Aplicaciones",
-            "en": ""
+            "en": "Applications"
           },
           "paragraphs": [
             {
               "es": "A partir de ahí armamos el manual de marca, la papelería y una web nueva. Más adelante la marca llegó a las redes, donde diseñé un sistema de contenido para tips, datos y servicios.",
-              "en": ""
+              "en": "From there we put together the brand manual, the stationery and a new website. Later the brand moved into social media, where I designed a content system for tips, facts and services."
             }
           ]
         },
@@ -3548,7 +3548,7 @@
           "kind": "section",
           "title": {
             "es": "Papelería",
-            "en": ""
+            "en": "Stationery"
           },
           "content": [
             {
@@ -3559,7 +3559,7 @@
                   "src": "assets/img/cases/carol-wilson/papeleria.webp",
                   "alt": {
                     "es": "Papelería: carpeta, hoja membretada, sobre, cuaderno, libreta y tarjetas con la marca",
-                    "en": ""
+                    "en": "Stationery: folder, letterhead, envelope, notebook, notepad and cards with the brand"
                   }
                 },
                 {
@@ -3567,7 +3567,7 @@
                   "src": "assets/img/cases/carol-wilson/papeleria-tarjetas.webp",
                   "alt": {
                     "es": "Tarjetas personales, frente turquesa y dorso blanco con los datos del consultorio",
-                    "en": ""
+                    "en": "Business cards, turquoise front and white back with the practice details"
                   }
                 }
               ]
@@ -3578,7 +3578,7 @@
           "kind": "section",
           "title": {
             "es": "Web",
-            "en": ""
+            "en": "Web"
           },
           "content": [
             {
@@ -3586,7 +3586,7 @@
               "src": "assets/img/cases/carol-wilson/web-laptop-home.webp",
               "alt": {
                 "es": "Home de la web en una laptop: Liebe Patientinnen, liebe Patienten",
-                "en": ""
+                "en": "Website home page on a laptop: Liebe Patientinnen, liebe Patienten"
               },
               "maxWidth": 1100,
               "align": "center"
@@ -3603,7 +3603,7 @@
                   "src": "assets/img/cases/carol-wilson/web-home.webp",
                   "alt": {
                     "es": "Home con la foto de la recepción y el saludo a los pacientes",
-                    "en": ""
+                    "en": "Home page with the reception photo and the greeting to patients"
                   }
                 },
                 {
@@ -3611,7 +3611,7 @@
                   "src": "assets/img/cases/carol-wilson/web-servicios.webp",
                   "alt": {
                     "es": "Sección Unsere Dienstleistungen con tarjetas de servicios e íconos",
-                    "en": ""
+                    "en": "Unsere Dienstleistungen section with service cards and icons"
                   }
                 },
                 {
@@ -3619,7 +3619,7 @@
                   "src": "assets/img/cases/carol-wilson/web-team.webp",
                   "alt": {
                     "es": "Sección Team con los retratos del equipo",
-                    "en": ""
+                    "en": "Team section with the team portraits"
                   }
                 },
                 {
@@ -3627,7 +3627,7 @@
                   "src": "assets/img/cases/carol-wilson/web-galeria.webp",
                   "alt": {
                     "es": "Galería de fotos del consultorio y del equipo",
-                    "en": ""
+                    "en": "Photo gallery of the practice and the team"
                   }
                 }
               ]
@@ -3638,11 +3638,11 @@
           "kind": "section",
           "title": {
             "es": "Redes",
-            "en": ""
+            "en": "Social media"
           },
           "intro": {
             "es": "Para el verano armamos una serie de tips con dientes como personajes, generados con IA y retrabajados, sobre un amarillo que rompe con el turquesa sin salirse de la marca.",
-            "en": ""
+            "en": "For summer we created a series of tips with teeth as characters, generated with AI and reworked, on a yellow that breaks away from the turquoise while staying on brand."
           },
           "content": [
             {
@@ -3656,7 +3656,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-personaje-helado.webp",
                   "alt": {
                     "es": "Personaje: un diente con un helado y gesto de dolor por sensibilidad",
-                    "en": ""
+                    "en": "Character: a tooth holding an ice cream and wincing from sensitivity"
                   },
                   "maxWidth": 512,
                   "rounded": true
@@ -3666,7 +3666,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-personaje-cuidados.webp",
                   "alt": {
                     "es": "Personaje: un diente pensativo rodeado de cepillo, hilo dental, manzana y calendario",
-                    "en": ""
+                    "en": "Character: a thoughtful tooth surrounded by a toothbrush, dental floss, an apple and a calendar"
                   },
                   "maxWidth": 512,
                   "rounded": true
@@ -3683,7 +3683,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-sommer-tipp-1.webp",
                   "alt": {
                     "es": "Sommer-Tipp: tomar suficiente agua también es bueno para los dientes",
-                    "en": ""
+                    "en": "Sommer-Tipp: drinking enough water is good for your teeth too"
                   }
                 },
                 {
@@ -3691,7 +3691,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-sommer-tipp-2.webp",
                   "alt": {
                     "es": "Sommer-Tipp: después de bebidas ácidas, esperar 30 minutos para cepillarse",
-                    "en": ""
+                    "en": "Sommer-Tipp: after acidic drinks, wait 30 minutes before brushing"
                   }
                 },
                 {
@@ -3699,7 +3699,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-sommer-tipp-3.webp",
                   "alt": {
                     "es": "Sommer-Tipp: dientes sensibles con el helado, no hay que ignorarlo",
-                    "en": ""
+                    "en": "Sommer-Tipp: don't ignore teeth that are sensitive to ice cream"
                   }
                 },
                 {
@@ -3707,7 +3707,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-sommer-tipp-4.webp",
                   "alt": {
                     "es": "Sommer-Tipp: un comienzo fresco después del verano, también para la sonrisa",
-                    "en": ""
+                    "en": "Sommer-Tipp: a fresh start after summer, for your smile too"
                   }
                 }
               ]
@@ -3716,7 +3716,7 @@
               "type": "subheading",
               "text": {
                 "es": "Datos y servicios",
-                "en": ""
+                "en": "Facts and services"
               }
             },
             {
@@ -3730,7 +3730,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-dato-limpieza.webp",
                   "alt": {
                     "es": "Post: una limpieza profesional al año, menos caries y más salud dental",
-                    "en": ""
+                    "en": "Post: one professional cleaning a year, fewer cavities and better dental health"
                   }
                 },
                 {
@@ -3738,7 +3738,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-dato-caries.webp",
                   "alt": {
                     "es": "Post: las caries sin tratar son una de las enfermedades más comunes del mundo",
-                    "en": ""
+                    "en": "Post: untreated cavities are among the most common diseases in the world"
                   }
                 },
                 {
@@ -3746,7 +3746,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-dato-periodontitis.webp",
                   "alt": {
                     "es": "Post: la periodontitis puede avanzar sin que se note",
-                    "en": ""
+                    "en": "Post: periodontitis can progress without being noticed"
                   }
                 },
                 {
@@ -3754,7 +3754,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-servicio-blanqueamiento.webp",
                   "alt": {
                     "es": "Post: así funciona nuestro blanqueamiento, en cinco pasos",
-                    "en": ""
+                    "en": "Post: how our whitening works, in five steps"
                   }
                 },
                 {
@@ -3762,7 +3762,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-servicio-airflow.webp",
                   "alt": {
                     "es": "Post: limpieza profesional con Airflow, suave, efectiva y segura",
-                    "en": ""
+                    "en": "Post: professional cleaning with Airflow, gentle, effective and safe"
                   }
                 },
                 {
@@ -3770,7 +3770,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-tip-fluor.webp",
                   "alt": {
                     "es": "Post: flúor, realmente necesario",
-                    "en": ""
+                    "en": "Post: fluoride, is it really necessary?"
                   }
                 }
               ]
@@ -3779,7 +3779,7 @@
               "type": "subheading",
               "text": {
                 "es": "Perfil y equipo",
-                "en": ""
+                "en": "Profile and team"
               }
             },
             {
@@ -3792,7 +3792,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-perfil-tradition.webp",
                   "alt": {
                     "es": "Post de presentación: Fürsorge mit Tradition, neu gedacht",
-                    "en": ""
+                    "en": "Introduction post: Fürsorge mit Tradition, neu gedacht"
                   }
                 },
                 {
@@ -3800,7 +3800,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-perfil-neues-kapitel.webp",
                   "alt": {
                     "es": "Post de la cuenta anterior: ein neues Kapitel beginnt",
-                    "en": ""
+                    "en": "Post from the previous account: ein neues Kapitel beginnt"
                   }
                 },
                 {
@@ -3808,7 +3808,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-team-caroline.webp",
                   "alt": {
                     "es": "Post del equipo: retrato de Caroline Wilson",
-                    "en": ""
+                    "en": "Team post: portrait of Caroline Wilson"
                   }
                 },
                 {
@@ -3816,7 +3816,7 @@
                   "src": "assets/img/cases/carol-wilson/redes-team-marion.webp",
                   "alt": {
                     "es": "Post del equipo: retrato de Marion",
-                    "en": ""
+                    "en": "Team post: portrait of Marion"
                   }
                 }
               ]
@@ -3827,11 +3827,11 @@
       "result": {
         "label": {
           "es": "Resultado",
-          "en": ""
+          "en": "Result"
         },
         "text": {
           "es": "El consultorio tiene una marca renovada, que conserva el espíritu con el que nació.",
-          "en": ""
+          "en": "The practice has a refreshed brand that keeps the spirit it was born with."
         }
       },
       "brandColor": "#009F97"
