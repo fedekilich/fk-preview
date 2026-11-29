@@ -588,12 +588,12 @@ en = "Arm"
 [caso.arm.oneLiner]
 nota = "Una línea que resume el caso. Es lo que se lee en la card del catálogo y bajo el título del detalle."
 es = "Motion graphics para videos de producto sobre servidores"
-en = ""
+en = "Motion graphics for product videos about servers"
 
 [caso.arm.role]
 nota = "Qué hiciste vos en el proyecto. Va en la ficha del detalle."
 es = "Motion Designer · Equipo freelance"
-en = ""
+en = "Motion Designer · Freelance team"
 
 [caso.arm.period]
 nota = "Cuándo se hizo. Va en la ficha del detalle."

@@ -186,7 +186,8 @@ function videoItem(item, lang) {
   link.target = "_blank";
   link.rel = "noopener";
   link.style.aspectRatio = item.ratio || "16 / 9";
-  link.setAttribute("aria-label", `${t("work.watchVideo", lang)}: ${item.title}`);
+  const title = pick(item.title, lang);
+  link.setAttribute("aria-label", `${t("work.watchVideo", lang)}: ${title}`);
 
   if (item.poster) {
     const img = document.createElement("img");
@@ -207,7 +208,7 @@ function videoItem(item, lang) {
     event.preventDefault();
     const frame = document.createElement("iframe");
     frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.id)}?autoplay=1&rel=0`;
-    frame.title = item.title;
+    frame.title = title;
     frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     frame.allowFullscreen = true;
 

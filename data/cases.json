@@ -3851,15 +3851,15 @@
       },
       "eyebrow": {
         "es": "Caso",
-        "en": ""
+        "en": "Case study"
       },
       "oneLiner": {
         "es": "Motion graphics para videos de producto sobre servidores",
-        "en": ""
+        "en": "Motion graphics for product videos about servers"
       },
       "role": {
         "es": "Motion Designer · Equipo freelance",
-        "en": ""
+        "en": "Motion Designer · Freelance team"
       },
       "period": {
         "es": "2026",
@@ -3898,7 +3898,7 @@
           "wide": true,
           "value": {
             "es": "Motion Designer · Equipo freelance",
-            "en": ""
+            "en": "Motion Designer · Freelance team"
           }
         },
         {
@@ -3909,7 +3909,7 @@
           "wide": true,
           "value": {
             "es": "Junto a Martín Motta",
-            "en": ""
+            "en": "With Martín Motta"
           },
           "link": {
             "text": "Martín Motta",
@@ -3924,7 +3924,7 @@
           "wide": true,
           "value": {
             "es": "Motion graphics",
-            "en": ""
+            "en": "Motion graphics"
           }
         }
       ],
@@ -3933,12 +3933,12 @@
           "kind": "block",
           "label": {
             "es": "Punto de partida",
-            "en": ""
+            "en": "Starting point"
           },
           "paragraphs": [
             {
               "es": "Arm diseña la arquitectura de procesadores que usa buena parte de la industria. Necesitaba piezas audiovisuales que mostraran qué cambia con su tecnología en dos casos concretos con IA, la codificación de video y la gestión de una empresa. Los datos eran técnicos y densos, y tenían que entenderse de un vistazo.",
-              "en": ""
+              "en": "Arm designs the processor architecture used by much of the industry. It needed video pieces showing what changes with its technology in two specific AI use cases, video encoding and business management. The data was technical and dense, and had to be understood at a glance."
             }
           ]
         },
@@ -3952,7 +3952,7 @@
               "src": "assets/img/cases/arm/arm-mockup-auditorio.webp",
               "alt": {
                 "es": "Auditorio con la comparativa x86 contra Arm AGI en la pantalla del escenario",
-                "en": ""
+                "en": "Auditorium with the x86 vs. Arm AGI comparison on the stage screen"
               }
             }
           ]
@@ -3961,12 +3961,12 @@
           "kind": "block",
           "label": {
             "es": "Qué se hizo",
-            "en": ""
+            "en": "What we did"
           },
           "paragraphs": [
             {
               "es": "Partimos de escenas ya diseñadas y las llevamos al movimiento: diagramas, flujos de datos y comparativas, con un ritmo pensado para que cada dato se lea a tiempo. El trabajo pasó por varias rondas con el cliente, que tenía criterios muy precisos sobre cómo debía comportarse cada animación.",
-              "en": ""
+              "en": "We started from scenes that had already been designed and set them in motion: diagrams, data flows and comparisons, paced so that each figure can be read in time. The work went through several rounds with the client, who had very precise criteria about how each animation should behave."
             }
           ]
         },
@@ -3974,7 +3974,7 @@
           "kind": "credit",
           "text": {
             "es": "El sistema visual y la base de las escenas son de otro diseñador del equipo.",
-            "en": ""
+            "en": "The visual system and the base of the scenes are the work of another designer on the team."
           }
         },
         {
@@ -3986,13 +3986,16 @@
           },
           "intro": {
             "es": "La misma carga de codificación de video con inferencia de IA, corriendo en servidores x86 y en Arm AGI.",
-            "en": ""
+            "en": "The same video encoding workload with AI inference, running on x86 servers and on Arm AGI."
           },
           "content": [
             {
               "type": "youtube",
               "id": "UPR7_BNeMjg",
-              "title": "Video encoding",
+              "title": {
+                "es": "Video encoding",
+                "en": "Video encoding"
+              },
               "duration": "1:39",
               "poster": "assets/img/cases/arm/arm-enc-poster.webp",
               "ratio": "28/11"
@@ -4007,7 +4010,7 @@
                   "src": "assets/img/cases/arm/arm-enc-global.webp",
                   "alt": {
                     "es": "El video ocupa el 80 % del ancho de banda global de internet",
-                    "en": ""
+                    "en": "Video takes up 80% of global internet bandwidth"
                   }
                 },
                 {
@@ -4015,7 +4018,7 @@
                   "src": "assets/img/cases/arm/arm-enc-pipeline.webp",
                   "alt": {
                     "es": "Pipeline de codificación con detección de objetos, etiquetado y traducción",
-                    "en": ""
+                    "en": "Encoding pipeline with object detection, tagging and translation"
                   }
                 },
                 {
@@ -4023,7 +4026,7 @@
                   "src": "assets/img/cases/arm/arm-enc-servidores.webp",
                   "alt": {
                     "es": "Rack Arm AGI: 30 servidores 1U y 8160 núcleos",
-                    "en": ""
+                    "en": "Arm AGI rack: 30 1U servers and 8,160 cores"
                   }
                 },
                 {
@@ -4031,7 +4034,7 @@
                   "src": "assets/img/cases/arm/arm-enc-racks.webp",
                   "alt": {
                     "es": "Pared de racks de servidores",
-                    "en": ""
+                    "en": "Wall of server racks"
                   }
                 }
               ]
@@ -4047,13 +4050,16 @@
           },
           "intro": {
             "es": "Un ERP con agentes de IA que baja cada factura de 3,2 horas a 4 minutos, frente al circuito manual.",
-            "en": ""
+            "en": "An ERP with AI agents that cuts the time per invoice from 3.2 hours to 4 minutes, compared with the manual process."
           },
           "content": [
             {
               "type": "youtube",
               "id": "GEYrwUBUNQk",
-              "title": "ERP agéntico",
+              "title": {
+                "es": "ERP agéntico",
+                "en": "Agentic ERP"
+              },
               "duration": "1:57",
               "poster": "assets/img/cases/arm/arm-erp-poster.webp",
               "ratio": "28/11"
@@ -4068,7 +4074,7 @@
                   "src": "assets/img/cases/arm/arm-erp-facturas.webp",
                   "alt": {
                     "es": "3400 facturas por mes, con un promedio de 14 pasos cada una y 1450 horas de trabajo manual",
-                    "en": ""
+                    "en": "3,400 invoices a month, with an average of 14 steps each and 1,450 hours of manual work"
                   }
                 },
                 {
@@ -4076,7 +4082,7 @@
                   "src": "assets/img/cases/arm/arm-erp-agentes.webp",
                   "alt": {
                     "es": "Los agentes toman el trabajo repetitivo: total 4 minutos por factura",
-                    "en": ""
+                    "en": "The agents take on the repetitive work: 4 minutes in total per invoice"
                   }
                 },
                 {
@@ -4084,7 +4090,7 @@
                   "src": "assets/img/cases/arm/arm-erp-48x.webp",
                   "alt": {
                     "es": "ERP agéntico: 48 veces más rápido, 8 veces menos errores, 250 veces más capacidad",
-                    "en": ""
+                    "en": "Agentic ERP: 48 times faster, 8 times fewer errors, 250 times more capacity"
                   }
                 },
                 {
@@ -4092,7 +4098,7 @@
                   "src": "assets/img/cases/arm/arm-erp-humanos.webp",
                   "alt": {
                     "es": "Personas potenciadas, no reemplazadas: roles y capacidad liberada",
-                    "en": ""
+                    "en": "People empowered, not replaced: roles and freed-up capacity"
                   }
                 }
               ]
@@ -4103,11 +4109,11 @@
       "result": {
         "label": {
           "es": "Resultado",
-          "en": ""
+          "en": "Result"
         },
         "text": {
           "es": "Logramos piezas audiovisuales con ritmo y claridad, que le permitieron a Arm destacar sus avances.",
-          "en": ""
+          "en": "We delivered video pieces with rhythm and clarity, which let Arm showcase its advances."
         }
       }
     },
