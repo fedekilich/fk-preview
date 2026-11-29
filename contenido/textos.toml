@@ -423,7 +423,7 @@ en = "Buenos Aires, Argentina"
 [caso.gcba.client]
 nota = "Cliente y contexto del caso. Se ve en la card de Home y de Todo el trabajo. En la página del caso la volanta usa `eyebrow` y solo cae en `client` si está vacío."
 es = "Gobierno de la Ciudad de Buenos Aires"
-en = ""
+en = "Buenos Aires City Government"
 
 [caso.gcba.title]
 nota = "Título del caso. Aparece en la card, en el detalle y en la pestaña del navegador. Se diferencia del caso GCBA general, que se queda con «Gobierno de la Ciudad de Buenos Aires»."
@@ -433,17 +433,17 @@ en = "Buenos Aires City Government"
 [caso.gcba.oneLiner]
 nota = "Una línea que resume el caso. Es lo que se lee en la card del catálogo y bajo el título del detalle."
 es = "Comunicación de crisis, de la prevención a la vacunación"
-en = ""
+en = "Crisis communication, from prevention to vaccination"
 
 [caso.gcba.role]
 nota = "Qué hiciste vos en el proyecto. Va en la ficha del detalle."
 es = "Líder de diseño · Secretaría de Comunicaciones"
-en = ""
+en = "Design Lead · Secretariat of Communications"
 
 [caso.gcba.period]
 nota = "Cuándo se hizo. Va en la ficha del detalle."
 es = "Marzo 2020 – Agosto 2021"
-en = ""
+en = "March 2020 – August 2021"
 
 [caso.gcba.url]
 nota = "Sitio publicado del cliente. Si está vacío, la fila «Ver sitio» no aparece."

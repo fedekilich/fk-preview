@@ -1208,10 +1208,12 @@ function render() {
   nodes.client.textContent = client;
   nodes.line.textContent = pick(kase.oneLiner, lang);
 
-  // `titleLines` dice dónde cortar el título de la apertura
-  if (Array.isArray(kase.titleLines)) {
+  // `titleLines` dice dónde cortar el título de la apertura: una lista sola si
+  // vale para los dos idiomas, o { es, en } si el título cambia
+  const lines = Array.isArray(kase.titleLines) ? kase.titleLines : kase.titleLines?.[lang];
+  if (lines?.length) {
     nodes.title.replaceChildren();
-    kase.titleLines.forEach((line, i) => {
+    lines.forEach((line, i) => {
       if (i) nodes.title.append(document.createElement("br"));
       nodes.title.append(document.createTextNode(line));
     });

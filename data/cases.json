@@ -6,32 +6,38 @@
       "order": 1,
       "client": {
         "es": "Gobierno de la Ciudad de Buenos Aires",
-        "en": ""
+        "en": "Buenos Aires City Government"
       },
       "url": "",
       "title": {
         "es": "Gobierno de la Ciudad · COVID-19",
         "en": "Buenos Aires City Government"
       },
-      "titleLines": [
-        "Gobierno de la Ciudad",
-        "COVID-19"
-      ],
+      "titleLines": {
+        "es": [
+          "Gobierno de la Ciudad",
+          "COVID-19"
+        ],
+        "en": [
+          "Buenos Aires City Government",
+          "COVID-19"
+        ]
+      },
       "eyebrow": {
         "es": "Caso",
-        "en": ""
+        "en": "Case study"
       },
       "oneLiner": {
         "es": "Comunicación de crisis, de la prevención a la vacunación",
-        "en": ""
+        "en": "Crisis communication, from prevention to vaccination"
       },
       "role": {
         "es": "Líder de diseño · Secretaría de Comunicaciones",
-        "en": ""
+        "en": "Design Lead · Secretariat of Communications"
       },
       "period": {
         "es": "Marzo 2020 – Agosto 2021",
-        "en": ""
+        "en": "March 2020 – August 2021"
       },
       "tags": [
         "crisis-communication",
@@ -48,7 +54,7 @@
           },
           "value": {
             "es": "Marzo 2020 – Agosto 2021",
-            "en": ""
+            "en": "March 2020 – August 2021"
           }
         },
         {
@@ -69,7 +75,7 @@
           "wide": true,
           "value": {
             "es": "Líder de diseño · Secretaría de Comunicaciones",
-            "en": ""
+            "en": "Design Lead · Secretariat of Communications"
           }
         },
         {
@@ -80,20 +86,20 @@
           "wide": true,
           "value": {
             "es": "Redes, vía pública, televisión, señalética, folletería, web, mailings",
-            "en": ""
+            "en": "Social media, out-of-home, television, signage, print collateral, web, email"
           }
         }
       ],
       "disclaimer": {
         "es": "Más allá de la mirada que cada uno tenga sobre cómo se manejó la pandemia en Argentina, este caso no busca defender ni evaluar esas decisiones. Quiero mostrar lo que hizo un equipo que, en plena emergencia, tuvo que cambiar de un día para el otro su forma de trabajar para seguir comunicando.",
-        "en": ""
+        "en": "Whatever your view of how the pandemic was handled in Argentina, this case study doesn't set out to defend or assess those decisions. I want to show what a team did when, in the middle of an emergency, it had to change the way it worked overnight to keep communicating."
       },
       "heroImage": {
         "type": "image",
         "src": "assets/img/cases/gcba/testeate-via-publica.webp",
         "alt": {
           "es": "Vía pública Testeate: hay 4 formas de testearte, con o sin síntomas",
-          "en": ""
+          "en": "Out-of-home Get Tested campaign: there are 4 ways to get tested, with or without symptoms"
         },
         "bleed": true
       },
@@ -102,12 +108,12 @@
           "kind": "block",
           "label": {
             "es": "Punto de partida",
-            "en": ""
+            "en": "Starting point"
           },
           "paragraphs": [
             {
               "es": "Durante la pandemia, la Ciudad de Buenos Aires tuvo que informar sobre temas críticos, como las medidas de prevención, las restricciones, los protocolos para comercios y escuelas, y dónde testearse y vacunarse. Esa información cambiaba constantemente, en un contexto que ya era delicado. El desafío: comunicar con velocidad, claridad y sensibilidad.",
-              "en": ""
+              "en": "During the pandemic, the City of Buenos Aires had to keep people informed on critical issues such as prevention measures, restrictions, protocols for shops and schools, and where to get tested and vaccinated. That information changed constantly, in an already delicate context. The challenge: to communicate with speed, clarity and sensitivity."
             }
           ]
         },
@@ -115,12 +121,12 @@
           "kind": "block",
           "label": {
             "es": "Qué se hizo",
-            "en": ""
+            "en": "What we did"
           },
           "paragraphs": [
             {
               "es": "Reorganicé el equipo para responder en el momento, con trabajo a distancia, guardias rotativas y grupos divididos por temas y por soportes. Con ese esquema adaptamos la estética institucional que ya existía para que cada tipo de audiencia, desde el ciudadano común hasta las instituciones, tuviera su propio sistema y recibiera la información ordenada.",
-              "en": ""
+              "en": "I reorganized the team to respond in real time, with remote work, rotating on-call shifts and groups split by topic and by format. With that setup we adapted the existing institutional look so that each type of audience, from ordinary citizens to institutions, had its own system and received information in an organized way."
             }
           ]
         },
@@ -128,7 +134,7 @@
           "kind": "credit",
           "text": {
             "es": "Piezas del equipo de diseño que coordinaba en la Secretaría de Comunicaciones.",
-            "en": ""
+            "en": "Work by the design team I coordinated at the Secretariat of Communications."
           }
         },
         {
@@ -137,14 +143,14 @@
           "number": "01",
           "title": {
             "es": "Iconografía",
-            "en": ""
+            "en": "Iconography"
           },
           "content": [
             {
               "type": "iconGrid",
               "label": {
                 "es": "Prevención y salud",
-                "en": ""
+                "en": "Prevention and health"
               },
               "columns": 6,
               "mobileColumns": 3,
@@ -154,84 +160,84 @@
                   "src": "assets/img/cases/gcba/prevencion-01-toser-codo.svg",
                   "alt": {
                     "es": "Ícono toser en el codo",
-                    "en": ""
+                    "en": "Cough into your elbow icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-02-barbijo.svg",
                   "alt": {
                     "es": "Ícono barbijo",
-                    "en": ""
+                    "en": "Face mask icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-03-lavado-manos.svg",
                   "alt": {
                     "es": "Ícono lavado de manos",
-                    "en": ""
+                    "en": "Handwashing icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-04-quedarse-en-casa.svg",
                   "alt": {
                     "es": "Ícono quedarse en casa",
-                    "en": ""
+                    "en": "Stay home icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-05-consultas.svg",
                   "alt": {
                     "es": "Ícono consultas",
-                    "en": ""
+                    "en": "Inquiries icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-06-medicamentos.svg",
                   "alt": {
                     "es": "Ícono medicamentos",
-                    "en": ""
+                    "en": "Medication icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-07-medico.svg",
                   "alt": {
                     "es": "Ícono médico",
-                    "en": ""
+                    "en": "Doctor icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-08-hospital.svg",
                   "alt": {
                     "es": "Ícono hospital",
-                    "en": ""
+                    "en": "Hospital icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-09-cronometro.svg",
                   "alt": {
                     "es": "Ícono cronómetro",
-                    "en": ""
+                    "en": "Stopwatch icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-10-checklist.svg",
                   "alt": {
                     "es": "Ícono checklist",
-                    "en": ""
+                    "en": "Checklist icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-11-receta.svg",
                   "alt": {
                     "es": "Ícono receta médica",
-                    "en": ""
+                    "en": "Prescription icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/prevencion-12-perro-guia.svg",
                   "alt": {
                     "es": "Ícono perro guía",
-                    "en": ""
+                    "en": "Guide dog icon"
                   }
                 }
               ]
@@ -240,7 +246,7 @@
               "type": "iconGrid",
               "label": {
                 "es": "Actividades y nuevas medidas",
-                "en": ""
+                "en": "Activities and new measures"
               },
               "columns": 6,
               "mobileColumns": 3,
@@ -251,21 +257,21 @@
                   "src": "assets/img/cases/gcba/actividades-01-calesita.svg",
                   "alt": {
                     "es": "Ícono calesita",
-                    "en": ""
+                    "en": "Carousel icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-02-gastronomia.svg",
                   "alt": {
                     "es": "Ícono gastronomía",
-                    "en": ""
+                    "en": "Dining icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-03-musica.svg",
                   "alt": {
                     "es": "Ícono música",
-                    "en": ""
+                    "en": "Music icon"
                   },
                   "scale": 1.27
                 },
@@ -273,63 +279,63 @@
                   "src": "assets/img/cases/gcba/actividades-04-bicicleta.svg",
                   "alt": {
                     "es": "Ícono bicicleta",
-                    "en": ""
+                    "en": "Bicycle icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-05-running.svg",
                   "alt": {
                     "es": "Ícono running",
-                    "en": ""
+                    "en": "Running icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-06-rollers.svg",
                   "alt": {
                     "es": "Ícono rollers",
-                    "en": ""
+                    "en": "Roller skating icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-07-tren.svg",
                   "alt": {
                     "es": "Ícono tren",
-                    "en": ""
+                    "en": "Train icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-08-peluqueria.svg",
                   "alt": {
                     "es": "Ícono peluquería",
-                    "en": ""
+                    "en": "Hair salon icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-09-farmacia.svg",
                   "alt": {
                     "es": "Ícono farmacia",
-                    "en": ""
+                    "en": "Pharmacy icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-10-iglesia.svg",
                   "alt": {
                     "es": "Ícono iglesia",
-                    "en": ""
+                    "en": "Church icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-11-mezquita.svg",
                   "alt": {
                     "es": "Ícono mezquita",
-                    "en": ""
+                    "en": "Mosque icon"
                   }
                 },
                 {
                   "src": "assets/img/cases/gcba/actividades-12-sinagoga.svg",
                   "alt": {
                     "es": "Ícono sinagoga",
-                    "en": ""
+                    "en": "Synagogue icon"
                   }
                 }
               ]
@@ -342,7 +348,7 @@
           "number": "02",
           "title": {
             "es": "Prevención",
-            "en": ""
+            "en": "Prevention"
           },
           "content": [
             {
@@ -356,7 +362,7 @@
                   "src": "assets/img/cases/gcba/montaje-folleto.webp",
                   "alt": {
                     "es": "Folleto de lavado de manos en la mano",
-                    "en": ""
+                    "en": "Hand-held handwashing leaflet"
                   }
                 },
                 {
@@ -364,7 +370,7 @@
                   "src": "assets/img/cases/gcba/placa-lavado-manos.webp",
                   "alt": {
                     "es": "Placa de WhatsApp con los pasos del lavado de manos",
-                    "en": ""
+                    "en": "WhatsApp graphic with the handwashing steps"
                   },
                   "shadow": true
                 },
@@ -373,7 +379,7 @@
                   "src": "assets/img/cases/gcba/placa-institucional.webp",
                   "alt": {
                     "es": "Placa de WhatsApp institucional con prevención y síntomas",
-                    "en": ""
+                    "en": "Official WhatsApp graphic on prevention and symptoms"
                   },
                   "shadow": true
                 }
@@ -387,7 +393,7 @@
           "number": "03",
           "title": {
             "es": "Vía pública",
-            "en": ""
+            "en": "Out-of-home"
           },
           "content": [
             {
@@ -395,7 +401,7 @@
               "src": "assets/img/cases/gcba/montaje-cartel.webp",
               "alt": {
                 "es": "Cartel #CuidarteEsCuidarnos en la calle",
-                "en": ""
+                "en": "#CuidarteEsCuidarnos street billboard"
               }
             },
             {
@@ -403,7 +409,7 @@
               "src": "assets/img/cases/gcba/sextuple-ayudemos.webp",
               "alt": {
                 "es": "Séxtuple Ayudemos entre todos a prevenir el coronavirus",
-                "en": ""
+                "en": "Six-panel poster: Let's all help prevent coronavirus"
               }
             },
             {
@@ -417,7 +423,7 @@
                   "src": "assets/img/cases/gcba/kiosco-107.webp",
                   "alt": {
                     "es": "Kiosco: si tenés fiebre, tos o dificultad para respirar, llamá gratis al 107",
-                    "en": ""
+                    "en": "Kiosk: if you have a fever, a cough or trouble breathing, call 107 for free"
                   }
                 },
                 {
@@ -425,7 +431,7 @@
                   "src": "assets/img/cases/gcba/via-publica-cuidarnos.webp",
                   "alt": {
                     "es": "Vía pública No dejemos de cuidarnos",
-                    "en": ""
+                    "en": "Out-of-home campaign Let's keep taking care of ourselves"
                   }
                 }
               ]
@@ -438,7 +444,7 @@
           "number": "04",
           "title": {
             "es": "Redes",
-            "en": ""
+            "en": "Social media"
           },
           "content": [
             {
@@ -448,7 +454,7 @@
                 "src": "assets/img/cases/gcba/celular-cuarentena-responsable.webp",
                 "alt": {
                   "es": "Placa Cuarentena Responsable en un celular",
-                  "en": ""
+                  "en": "Responsible Quarantine post on a phone"
                 },
                 "phoneShadow": true,
                 "ratio": 0.4899
@@ -465,7 +471,7 @@
                       "src": "assets/img/cases/gcba/placa-calesitas.webp",
                       "alt": {
                         "es": "Placa calesitas",
-                        "en": ""
+                        "en": "Carousels post"
                       },
                       "shadow": true
                     },
@@ -474,7 +480,7 @@
                       "src": "assets/img/cases/gcba/placa-transporte.webp",
                       "alt": {
                         "es": "Placa transporte y movilidad",
-                        "en": ""
+                        "en": "Transport and mobility post"
                       },
                       "shadow": true
                     },
@@ -483,7 +489,7 @@
                       "src": "assets/img/cases/gcba/placa-culto.webp",
                       "alt": {
                         "es": "Placa culto",
-                        "en": ""
+                        "en": "Worship post"
                       },
                       "shadow": true
                     }
@@ -500,7 +506,7 @@
                       "src": "assets/img/cases/gcba/placa-gastronomia.webp",
                       "alt": {
                         "es": "Placa gastronomía",
-                        "en": ""
+                        "en": "Dining post"
                       },
                       "shadow": true
                     },
@@ -509,7 +515,7 @@
                       "src": "assets/img/cases/gcba/placa-domestico.webp",
                       "alt": {
                         "es": "Placa servicio doméstico",
-                        "en": ""
+                        "en": "Domestic work post"
                       },
                       "shadow": true
                     },
@@ -518,7 +524,7 @@
                       "src": "assets/img/cases/gcba/placa-comercio-avellaneda.webp",
                       "alt": {
                         "es": "Placa actividad comercial Av. Avellaneda",
-                        "en": ""
+                        "en": "Avellaneda Avenue retail activity post"
                       },
                       "shadow": true
                     }
@@ -534,7 +540,7 @@
           "number": "05",
           "title": {
             "es": "Testeos",
-            "en": ""
+            "en": "Testing"
           },
           "content": [
             {
@@ -542,7 +548,7 @@
               "src": "assets/img/cases/gcba/montaje-tele-detectar.webp",
               "alt": {
                 "es": "Pantalla del dispositivo DetectAr en un televisor",
-                "en": ""
+                "en": "DetectAr device screen on a television"
               }
             },
             {
@@ -556,7 +562,7 @@
                   "src": "assets/img/cases/gcba/placa-testeos.webp",
                   "alt": {
                     "es": "Placa de testeos de coronavirus",
-                    "en": ""
+                    "en": "Coronavirus testing post"
                   }
                 },
                 {
@@ -564,7 +570,7 @@
                   "src": "assets/img/cases/gcba/banner-detectar-colon.webp",
                   "alt": {
                     "es": "Banner DetectAr, Centro de Testeo Teatro Colón",
-                    "en": ""
+                    "en": "DetectAr banner, Teatro Colón testing center"
                   }
                 },
                 {
@@ -572,7 +578,7 @@
                   "src": "assets/img/cases/gcba/banner-postesteo.webp",
                   "alt": {
                     "es": "Banner recomendaciones postesteo",
-                    "en": ""
+                    "en": "Post-test recommendations banner"
                   }
                 },
                 {
@@ -580,7 +586,7 @@
                   "src": "assets/img/cases/gcba/pantalla-hisopados.webp",
                   "alt": {
                     "es": "Pantalla con la cantidad de vecinos hisopados",
-                    "en": ""
+                    "en": "Screen showing the number of residents swabbed"
                   }
                 }
               ]
@@ -596,7 +602,7 @@
                   "src": "assets/img/cases/gcba/foto-centro-testeo.webp",
                   "alt": {
                     "es": "Foto de una unidad de testeo",
-                    "en": ""
+                    "en": "Photo of a testing unit"
                   }
                 },
                 {
@@ -604,7 +610,7 @@
                   "src": "assets/img/cases/gcba/foto-testeo-cartel.webp",
                   "alt": {
                     "es": "Foto de un centro de testeo con cartelería",
-                    "en": ""
+                    "en": "Photo of a testing center with signage"
                   }
                 }
               ]
@@ -617,7 +623,7 @@
           "number": "06",
           "title": {
             "es": "Vacunación",
-            "en": ""
+            "en": "Vaccination"
           },
           "content": [
             {
@@ -627,7 +633,7 @@
                 "src": "assets/img/cases/gcba/vacunacion-mayores-80.webp",
                 "alt": {
                   "es": "Plan de vacunación: si vos o un familiar son mayores de 80 años, reservá un turno",
-                  "en": ""
+                  "en": "Vaccination plan: if you or a relative are over 80, book an appointment"
                 },
                 "shadow": true,
                 "ratio": 2.0
@@ -638,7 +644,7 @@
                   "src": "assets/img/cases/gcba/senaletica-puesto.webp",
                   "alt": {
                     "es": "Señalética Puesto 1 Vacunación",
-                    "en": ""
+                    "en": "Vaccination Station 1 signage"
                   },
                   "shadow": true,
                   "ratio": 2.4961
@@ -648,7 +654,7 @@
                   "src": "assets/img/cases/gcba/senaletica-espera.webp",
                   "alt": {
                     "es": "Señalética Sector de espera",
-                    "en": ""
+                    "en": "Waiting area signage"
                   },
                   "shadow": true,
                   "ratio": 2.0
@@ -666,7 +672,7 @@
                   "src": "assets/img/cases/gcba/foto-acreditacion.webp",
                   "alt": {
                     "es": "Foto de la señalética de acreditación en el vacunatorio",
-                    "en": ""
+                    "en": "Photo of the check-in signage at the vaccination center"
                   }
                 },
                 {
@@ -674,7 +680,7 @@
                   "src": "assets/img/cases/gcba/foto-sala-espera.webp",
                   "alt": {
                     "es": "Foto del sector de espera del vacunatorio",
-                    "en": ""
+                    "en": "Photo of the vaccination center waiting area"
                   }
                 }
               ]
@@ -686,62 +692,62 @@
         "kind": "numbers",
         "label": {
           "es": "La campaña en números",
-          "en": ""
+          "en": "The campaign in numbers"
         },
         "items": [
           {
             "value": "+10",
             "label": {
               "es": "diseñadores y diseñadoras",
-              "en": ""
+              "en": "designers"
             },
             "source": {
               "es": "Secretaría de Comunicaciones",
-              "en": ""
+              "en": "Secretariat of Communications"
             }
           },
           {
             "value": "+500",
             "label": {
               "es": "piezas producidas",
-              "en": ""
+              "en": "pieces produced"
             },
             "source": {
               "es": "Archivo propio",
-              "en": ""
+              "en": "In-house records"
             }
           },
           {
             "value": "52",
             "label": {
               "es": "centros de testeo",
-              "en": ""
+              "en": "testing centers"
             },
             "source": {
               "es": "Enero 2022 · Gobierno de la Ciudad de Buenos Aires",
-              "en": ""
+              "en": "January 2022 · Buenos Aires City Government"
             }
           },
           {
             "value": "15",
             "label": {
               "es": "unidades móviles",
-              "en": ""
+              "en": "mobile units"
             },
             "source": {
               "es": "Enero 2022 · Gobierno de la Ciudad de Buenos Aires",
-              "en": ""
+              "en": "January 2022 · Buenos Aires City Government"
             }
           },
           {
             "value": "44",
             "label": {
               "es": "centros de vacunación",
-              "en": ""
+              "en": "vaccination centers"
             },
             "source": {
               "es": "2021 · Gobierno de la Ciudad de Buenos Aires",
-              "en": ""
+              "en": "2021 · Buenos Aires City Government"
             }
           }
         ]
