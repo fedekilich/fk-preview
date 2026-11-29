@@ -1595,6 +1595,13 @@
   .pal.pal--sw.pal--lead { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pal.pal--sw.pal--lead > :first-child { grid-column: 1 / -1; }
   .type__cell--lead .type__sample { font-size: clamp(2.3rem, 9vw, 3.4rem); }
+  /* El alfabeto es una sola palabra larga: en pantallas angostas se achica
+     para entrar entero y, si una tipografía muy ancha igual no entra, se corta
+     en vez de correr la página de costado */
+  .type__abc {
+    font-size: clamp(0.7rem, 3.9vw, 0.9375rem);
+    overflow-wrap: anywhere;
+  }
 
   .trama__txt,
   .trama__imgs { grid-column: 1 / -1; }
